@@ -1,0 +1,98 @@
+[
+  {
+    "titulo": "Cómo suena el latín y qué son los casos",
+    "mensajes": [
+      "🏛️ <b>Salvete, discipuli!</b> (¡Hola, alumnos!)\n\nBienvenidos al curso. Cada día recibirán <b>5 palabras nuevas</b> y cada 5 días una <b>lección</b> corta como esta. Cada 7 días hay <b>repaso</b>. Respondan los quizzes: son anónimos, nadie ve quién se equivoca 😉",
+      "🗣️ <b>Lección 1 · Cómo suena el latín</b>\n\nUsaremos la pronunciación clásica (la de Cicerón). Casi todo se lee como en español, salvo esto:\n\n• <b>c</b> siempre suena «k»: <i>Cicero</i> → «Kíkero»\n• <b>g</b> siempre suave: <i>regina</i> → «reguina»\n• <b>v</b> suena como «u»: <i>via</i> → «uía»\n• <b>ae</b> suena «ai»: <i>puellae</i> → «puelai»\n• <b>qu</b> suena «ku»: <i>aqua</i> → «akua»\n• <b>i</b> antes de vocal suena «y»: <i>iam</i> → «yam»\n• <b>h</b> se aspira suave, como en inglés.",
+      "📌 <b>El latín no tiene artículos</b>\n\n<i>puella</i> puede ser «la niña», «una niña» o «niña». En español elegimos el artículo según el contexto.",
+      "🧩 <b>La idea más importante: los casos</b>\n\nEn español el <b>orden</b> dice quién hace qué. En latín lo dice la <b>terminación</b>:\n\n<i>Puella rosam amat.</i>\n<i>Rosam puella amat.</i>\n\n¡Las dos significan «La niña ama la rosa»! <i>puell<b>a</b></i> (terminación -a) es el sujeto; <i>ros<b>am</b></i> (terminación -am) es lo que se ama.\n\nEl latín tiene 6 casos:\n• <b>Nominativo</b>: sujeto\n• <b>Genitivo</b>: «de» (posesión)\n• <b>Dativo</b>: «a, para» (a quién se da algo)\n• <b>Acusativo</b>: complemento directo\n• <b>Ablativo</b>: «con, en, por, desde»\n• <b>Vocativo</b>: para llamar a alguien\n\nNo hay que memorizarlos hoy: los iremos viendo de a poco. Y el verbo suele ir <b>al final</b> de la frase."
+    ],
+    "quizzes": [
+      {"pregunta": "¿Cómo se pronuncia «Cicero» en latín clásico?", "opciones": ["Kíkero", "Sísero", "Chíchero", "Zízero"], "correcta": 0, "explicacion": "En latín clásico la c siempre suena como k."},
+      {"pregunta": "¿Cómo suena la v de «via»?", "opciones": ["Como u: «uía»", "Como b: «bía»", "Como f: «fía»", "No suena"], "correcta": 0, "explicacion": "La v clásica suena como u (parecida a la w del inglés)."},
+      {"pregunta": "«Puella» puede traducirse como…", "opciones": ["solo «la niña»", "solo «una niña»", "«la niña», «una niña» o «niña»", "«las niñas»"], "correcta": 2, "explicacion": "El latín no tiene artículos: se agregan en español según el contexto."},
+      {"pregunta": "En latín, ¿qué indica sobre todo quién es el sujeto de la frase?", "opciones": ["La terminación de la palabra", "Que vaya primero", "El artículo", "La entonación"], "correcta": 0, "explicacion": "Las terminaciones (los casos) marcan la función; el orden es bastante libre."}
+    ]
+  },
+  {
+    "titulo": "Primera declinación: nominativo y acusativo",
+    "mensajes": [
+      "📘 <b>Lección 2 · La primera declinación (parte 1)</b>\n\nLas palabras que terminan en <b>-a</b> como <i>puella, rosa, silva, nauta</i> forman la <b>primera declinación</b>. Casi todas son femeninas.\n\n⚠️ Excepciones: <i>nauta, agricola, poeta</i> son <b>masculinas</b> (en Roma esos oficios eran de hombres).",
+      "📋 <b>Sujeto y complemento directo</b>\n\n<pre>          Singular   Plural\nSujeto    puella     puellae\nC. dir.   puellam    puellas</pre>\n\nEl sujeto se llama <b>nominativo</b> y el complemento directo, <b>acusativo</b>.",
+      "🔎 <b>Ejemplos</b>\n\n• <i>Puella rosam amat.</i> → La niña ama la rosa.\n• <i>Puellae rosas amant.</i> → Las niñas aman las rosas.\n• <i>Nauta insulam spectat.</i> → El marinero mira la isla.\n• <i>Insulam nauta spectat.</i> → ¡Lo mismo! El marinero mira la isla.",
+      "⚖️ <b>Con <i>est</i> / <i>sunt</i> no se usa acusativo</b>\n\n• <i>Sicilia est insula.</i> → Sicilia es una isla. (<i>insula</i>, no <i>insulam</i>)\n• <i>Puellae sunt in silva.</i> → Las niñas están en el bosque.\n• <i>In silva est aqua.</i> → En el bosque hay agua.\n\n<i>est</i> = es / está / hay; <i>sunt</i> = son / están / hay."
+    ],
+    "quizzes": [
+      {"pregunta": "¿Cuál es el acusativo singular de «silva»?", "opciones": ["silvam", "silvae", "silvas", "silva"], "correcta": 0, "explicacion": "Singular: silva (sujeto), silvam (complemento directo)."},
+      {"pregunta": "En «Nauta rosas portat», ¿quién lleva las rosas?", "opciones": ["El marinero", "Las rosas", "Los marineros", "No se puede saber"], "correcta": 0, "explicacion": "nauta = sujeto singular; rosas = acusativo plural (lo que se lleva)."},
+      {"pregunta": "Completa: «Puellae in insula ___» (están).", "opciones": ["sunt", "est", "amat", "insulam"], "correcta": 0, "explicacion": "Sujeto plural (puellae) → verbo plural: sunt."},
+      {"pregunta": "Traduce: «Sicilia est insula».", "opciones": ["Sicilia es una isla", "Sicilia tiene una isla", "Sicilia está en la isla", "La isla es de Sicilia"], "correcta": 0, "explicacion": "Con est el predicado va en nominativo: insula."},
+      {"pregunta": "¿De qué género es «agricola»?", "opciones": ["Masculino", "Femenino", "Neutro"], "correcta": 0, "explicacion": "Aunque termina en -a, agricola (como nauta y poeta) es masculino."}
+    ]
+  },
+  {
+    "titulo": "Verbos de la primera conjugación: presente",
+    "mensajes": [
+      "⚙️ <b>Lección 3 · Los verbos en -āre</b>\n\nLos verbos como <i>amare, laudare, vocare</i> forman la <b>primera conjugación</b>. En el diccionario aparecen por la 1.ª persona: <i>amo</i> (yo amo), no por el infinitivo.",
+      "📋 <b>El presente</b>\n\n<pre>amo       yo amo\namas      tú amas\namat      él / ella ama\namamus    nosotros amamos\namatis    vosotros amáis\namant     ellos aman</pre>\n\nSe parece mucho al español 😄 El pronombre casi nunca se escribe: <i>amo</i> ya dice «yo».",
+      "🗝️ <b>Partes principales</b>\n\n<i>amo, amare, amavi, amatum</i>\n\n1. <i>amo</i>: yo amo\n2. <i>amare</i>: amar (infinitivo)\n3. <i>amavi</i>: amé (para el pasado, más adelante)\n4. <i>amatum</i>: amado (también más adelante)\n\nPor ahora basta con las dos primeras.",
+      "🔎 <b>Ejemplos</b>\n\n• <i>Agricolae laborant.</i> → Los agricultores trabajan.\n• <i>Poeta reginam laudat.</i> → El poeta alaba a la reina.\n• <i>In silva ambulamus.</i> → Paseamos por el bosque.\n• <i>Cur nautas vocatis?</i> → ¿Por qué llaman a los marineros?\n\n🎁 <b>Extra · el imperativo</b>: <i>ama!</i> (¡ama!), <i>amate!</i> (¡amen!). <i>Para!</i> = ¡prepara!"
+    ],
+    "quizzes": [
+      {"pregunta": "¿Cómo se dice «nosotros llamamos»?", "opciones": ["vocamus", "vocant", "vocatis", "vocas"], "correcta": 0, "explicacion": "-mus = nosotros: vocamus."},
+      {"pregunta": "«Laudant» significa…", "opciones": ["ellos alaban", "él alaba", "nosotros alabamos", "alabar"], "correcta": 0, "explicacion": "-nt = ellos/ellas."},
+      {"pregunta": "Traduce: «Puellae in via ambulant».", "opciones": ["Las niñas pasean por el camino", "La niña pasea por el camino", "Las niñas miran el camino", "Paseamos con las niñas"], "correcta": 0, "explicacion": "puellae = sujeto plural; ambulant = ellos/ellas pasean."},
+      {"pregunta": "Completa: «Tu epistulam ___» (llevas).", "opciones": ["portas", "portat", "porto", "portant"], "correcta": 0, "explicacion": "-s = tú: portas."},
+      {"pregunta": "¿Cuál es el infinitivo de «specto»?", "opciones": ["spectare", "spectat", "spectavi", "spectatum"], "correcta": 0, "explicacion": "La 2.ª parte principal es el infinitivo: spectare = mirar."}
+    ]
+  },
+  {
+    "titulo": "Primera declinación completa",
+    "mensajes": [
+      "📘 <b>Lección 4 · La primera declinación completa</b>\n\n<pre>        Singular   Plural\nNom.    puella     puellae\nGen.    puellae    puellarum\nDat.    puellae    puellis\nAcus.   puellam    puellas\nAbl.    puellā     puellis\nVoc.    puella     puellae</pre>\n\n(La ā del ablativo es una a larga. Se escribe igual, pero suena más larga.)",
+      "🟣 <b>Genitivo = «de»</b> (posesión)\n\n• <i>vita agricolae</i> → la vida del agricultor\n• <i>ira reginae</i> → la ira de la reina\n• <i>fama poetarum</i> → la fama de los poetas",
+      "🟢 <b>Dativo = «a, para»</b> (a quién se da algo)\n\n• <i>Regina poetae pecuniam dat.</i> → La reina le da dinero al poeta.\n• <i>Nauta puellis rosas dat.</i> → El marinero les da rosas a las niñas.",
+      "🔵 <b>Ablativo = «con, en, por, desde»</b>\n\nSuele ir después de preposiciones como <i>in, cum, sine, a/ab, e/ex, de</i>:\n• <i>in silvā</i> → en el bosque\n• <i>cum puellis</i> → con las niñas\n• <i>sine curā</i> → sin preocupación\n\n🟡 <b>Vocativo</b>: para llamar a alguien. <i>Ave, regina!</i> → ¡Salve, reina!",
+      "🕵️ <b>Truco detectivesco</b>\n\n<i>puellae</i> puede ser genitivo singular, dativo singular o nominativo plural. ¡El verbo ayuda!\n\n• <i>Puellae rosam amant.</i> → <i>amant</i> es plural, así que <i>puellae</i> = «las niñas» (sujeto).\n• <i>Agricola puellae rosam dat.</i> → el sujeto es <i>agricola</i>, así que <i>puellae</i> = «a la niña»."
+    ],
+    "quizzes": [
+      {"pregunta": "¿Qué caso es «puellarum»?", "opciones": ["Genitivo plural", "Dativo plural", "Acusativo plural", "Ablativo singular"], "correcta": 0, "explicacion": "-arum = genitivo plural: «de las niñas»."},
+      {"pregunta": "Traduce: «fama poetae».", "opciones": ["la fama del poeta", "la fama de los poetas", "el poeta famoso", "la fama es del poeta"], "correcta": 0, "explicacion": "poetae aquí es genitivo singular: «del poeta»."},
+      {"pregunta": "Completa: «Agricola ___ aquam dat» (a las niñas).", "opciones": ["puellis", "puellas", "puellarum", "puella"], "correcta": 0, "explicacion": "«A las niñas» = dativo plural: puellis."},
+      {"pregunta": "En «Agricola puellae rosam dat», ¿qué es «puellae»?", "opciones": ["Dativo: «a la niña»", "Nominativo plural: «las niñas»", "Genitivo: «de la niña»", "Acusativo plural"], "correcta": 0, "explicacion": "El sujeto es agricola y dat es singular: puellae es a quién se da."},
+      {"pregunta": "Completa: «Nauta cum ___ ambulat» (con las niñas).", "opciones": ["puellis", "puellas", "puellae", "puellarum"], "correcta": 0, "explicacion": "cum va con ablativo; ablativo plural = puellis."}
+    ]
+  },
+  {
+    "titulo": "Segunda declinación: masculinos",
+    "mensajes": [
+      "📗 <b>Lección 5 · La segunda declinación (masculinos)</b>\n\nPalabras en <b>-us</b> con genitivo en <b>-i</b>: <i>amicus, amici</i>. Casi todas son masculinas.\n\n<pre>        Singular   Plural\nNom.    amicus     amici\nGen.    amici      amicorum\nDat.    amico      amicis\nAcus.   amicum     amicos\nAbl.    amico      amicis\nVoc.    amice      amici</pre>",
+      "📣 <b>El vocativo en -e</b>\n\nEs la única declinación con un vocativo distinto: <i>amice!</i> → ¡amigo!\n\nComo en la famosa frase de César: <i>Et tu, Brute?</i> → ¿Tú también, Bruto? (<i>Brutus</i> → <i>Brute</i>).\n\nLas palabras en <b>-ius</b> hacen <b>-i</b>: <i>filius</i> → <i>fili!</i> (¡hijo!)",
+      "🧠 <b>Palabras en -er</b>\n\n• <i>puer, pueri</i>: conserva la e → <i>puerum, pueros</i>…\n• <i>ager, agri</i>: pierde la e → <i>agrum, agros</i>…\n• <i>vir, viri</i>: hombre\n\n¿Cómo saber cuál es cuál? Por el <b>genitivo</b>. Por eso siempre aprendemos la palabra con su genitivo: <i>liber, libri</i>.",
+      "🔎 <b>Ejemplos</b>\n\n• <i>Dominus servos vocat.</i> → El amo llama a los esclavos.\n• <i>Puer magistro librum dat.</i> → El niño le da el libro al maestro.\n• <i>Filius agricolae equum amat.</i> → El hijo del agricultor ama al caballo.\n• <i>Viri in agris laborant.</i> → Los hombres trabajan en los campos."
+    ],
+    "quizzes": [
+      {"pregunta": "¿Cuál es el acusativo plural de «amicus»?", "opciones": ["amicos", "amici", "amicorum", "amicis"], "correcta": 0, "explicacion": "-os = acusativo plural de la 2.ª declinación."},
+      {"pregunta": "¿Cuál es el vocativo de «Marcus»?", "opciones": ["Marce", "Marcus", "Marci", "Marco"], "correcta": 0, "explicacion": "Los masculinos en -us hacen el vocativo en -e: Marce!"},
+      {"pregunta": "¿Cuál es el genitivo singular de «ager»?", "opciones": ["agri", "ageri", "agris", "agrum"], "correcta": 0, "explicacion": "ager pierde la e: ager, agri."},
+      {"pregunta": "Traduce: «Magister pueris libros dat».", "opciones": ["El maestro les da libros a los niños", "Los niños le dan libros al maestro", "El maestro le da un libro al niño", "Los libros del maestro son de los niños"], "correcta": 0, "explicacion": "magister = sujeto; pueris = dativo plural; libros = acusativo plural."},
+      {"pregunta": "¿Qué caso es «deorum»?", "opciones": ["Genitivo plural", "Dativo plural", "Acusativo plural", "Ablativo plural"], "correcta": 0, "explicacion": "-orum = genitivo plural: «de los dioses»."}
+    ]
+  },
+  {
+    "titulo": "Neutros y adjetivos bonus, -a, -um",
+    "mensajes": [
+      "📙 <b>Lección 6 · Neutros de la segunda declinación</b>\n\nPalabras en <b>-um</b> con genitivo en <b>-i</b>: <i>bellum, belli</i> (guerra). Son <b>neutras</b>.\n\n<pre>        Singular   Plural\nNom.    bellum     bella\nGen.    belli      bellorum\nDat.    bello      bellis\nAcus.   bellum     bella\nAbl.    bello      bellis\nVoc.    bellum     bella</pre>",
+      "🥇 <b>Regla de oro de los neutros</b>\n\n1. Nominativo y acusativo son <b>siempre iguales</b>.\n2. En plural terminan en <b>-a</b>.\n\n⚠️ Ojo: <i>bella</i> no es «bella» ni una palabra de la 1.ª declinación. Es «las guerras» 😅\n\n<i>Si vis pacem, para bellum.</i> → Si quieres la paz, prepárate para la guerra.",
+      "🎨 <b>Adjetivos: bonus, bona, bonum</b>\n\nEl adjetivo tiene tres formas, una por género:\n• masculino <i>bonus</i> (se declina como <i>amicus</i>)\n• femenino <i>bona</i> (como <i>puella</i>)\n• neutro <i>bonum</i> (como <i>bellum</i>)\n\nConcuerda con su sustantivo en <b>género, número y caso</b>:\n<i>amicus bonus · puella bona · donum bonum</i>\n<i>amicos bonos · puellas bonas · dona bona</i>",
+      "⚠️ <b>Concordar no es «terminar igual»</b>\n\n<i>nauta bonus</i> → un buen marinero. <i>nauta</i> es masculino, así que el adjetivo va en masculino (<i>bonus</i>), aunque la terminación no coincida.\n\n🔎 <b>Ejemplos</b>\n• <i>Puer parvus librum magnum portat.</i> → El niño pequeño lleva un libro grande.\n• <i>Multi viri in oppido habitant.</i> → Muchos hombres viven en el pueblo.\n• <i>Magnum periculum est.</i> → Hay un gran peligro."
+    ],
+    "quizzes": [
+      {"pregunta": "¿Cuál es el acusativo plural de «donum»?", "opciones": ["dona", "donos", "donas", "donis"], "correcta": 0, "explicacion": "En los neutros, nominativo y acusativo plural terminan en -a."},
+      {"pregunta": "Elige el adjetivo correcto: «nauta ___» (bueno).", "opciones": ["bonus", "bona", "bonum", "boni"], "correcta": 0, "explicacion": "nauta es masculino: nauta bonus."},
+      {"pregunta": "Traduce: «Bella sunt magna».", "opciones": ["Las guerras son grandes", "La guerra es grande", "La bella es grande", "Las bellas son grandes"], "correcta": 0, "explicacion": "bella = plural neutro de bellum; magna concuerda (neutro plural)."},
+      {"pregunta": "«Consilium bonum» puede estar en…", "opciones": ["Nominativo o acusativo singular", "Solo nominativo", "Genitivo plural", "Ablativo singular"], "correcta": 0, "explicacion": "Neutro: nominativo y acusativo son iguales."},
+      {"pregunta": "Completa: «Puellae ___ rosas dant» (Las niñas buenas…).", "opciones": ["bonae", "bonas", "boni", "bona"], "correcta": 0, "explicacion": "puellae es nominativo femenino plural → bonae."}
+    ]
+  }
+]
