@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
 """
-Bot de latín para Telegram.
+Bot de latín para Telegram — una lección al día, repartida en tres envíos.
 
-Cada día publica 5 palabras nuevas (con un mini-quiz), cada 5 días una lección
-de gramática con ejercicios, y cada 7 días un repaso de palabras antiguas.
-Está pensado para ejecutarse UNA vez al día (por ejemplo con GitHub Actions).
+  🌅 mañana -> la lección del día (explicación y ejemplos)
+  ☀️ tarde  -> las 5 palabras nuevas de la lección + quiz
+  🌙 noche  -> ejercicios: quizzes y frases para traducir (respuesta escondida)
+
+Las lecciones están en contenido/bloque01.json, bloque02.json, ... y se leen en
+orden: la lección 1 del bloque 1 es el día 1, y así sucesivamente. Para agregar
+dos meses más basta con subir un nuevo archivo bloqueNN.json.
 
 Uso:
-  python bot.py                  -> envía al grupo el contenido de hoy
-  python bot.py --dia 6          -> envía el contenido del día 6
-  python bot.py --dia 6 --prueba -> muestra el día 6 en pantalla, sin enviar nada
-  python bot.py --validar        -> revisa que el contenido no tenga errores
-  python bot.py --buscar-chat    -> muestra el chat_id de los grupos donde está el bot
+  python bot.py                         -> envía lo que corresponde ahora (según la hora)
+  python bot.py --momento tarde         -> envía el envío de la tarde de hoy
+  python bot.py --dia 5 --momento todo  -> envía el día 5 completo
+  python bot.py --dia 5 --prueba        -> muestra el día 5 en pantalla, sin enviar
+  python bot.py --validar               -> revisa que el contenido no tenga errores
+  python bot.py --buscar-chat           -> muestra el chat_id de los grupos del bot
 
 Variables de entorno necesarias para enviar:
   TELEGRAM_TOKEN    token que te da @BotFather
@@ -32,23 +37,28 @@ from zoneinfo import ZoneInfo
 import requests
 
 BASE = Path(__file__).resolve().parent
+CONFIG = json.loads((BASE / "config.json").read_text(encoding="utf-8"))
 
-
-def cargar(ruta):
-    return json.loads((BASE / ruta).read_text(encoding="utf-8"))
-
-
-CONFIG = cargar("config.json")
-VOCAB = cargar("contenido/vocabulario.json")
-LECCIONES = cargar("contenido/lecciones.json")
-
-PALABRAS_POR_DIA = CONFIG.get("palabras_por_dia", 5)
-DIAS_ENTRE_LECCIONES = CONFIG.get("dias_entre_lecciones", 5)
-DIAS_ENTRE_REPASOS = CONFIG.get("dias_entre_repasos", 7)
-PREGUNTAS_DIARIAS = CONFIG.get("preguntas_diarias", 2)
-PREGUNTAS_REPASO = CONFIG.get("preguntas_repaso", 5)
 ZONA = ZoneInfo(CONFIG.get("zona_horaria", "America/Santiago"))
+MODO = CONFIG.get("modo", "diferido")  # "diferido" (3 envíos) o "todo_junto" (1 envío)
+PREGUNTAS_PALABRAS = CONFIG.get("preguntas_palabras", 2)
+PREGUNTAS_REPASO = CONFIG.get("preguntas_repaso_vocabulario", 5)
 PAUSA = 3  # segundos entre mensajes (Telegram limita ~20 mensajes/minuto por grupo)
+MOMENTOS = ("mañana", "tarde", "noche")
+
+
+def cargar_lecciones():
+    lecciones = []
+    archivos = sorted((BASE / "contenido").glob("bloque*.json"))
+    for archivo in archivos:
+        datos = json.loads(archivo.read_text(encoding="utf-8"))
+        for lec in datos:
+            lec["_archivo"] = archivo.name
+        lecciones += datos
+    return lecciones, [a.name for a in archivos]
+
+
+LECCIONES, ARCHIVOS = cargar_lecciones()
 
 
 # ---------------------------------------------------------------- utilidades
@@ -59,8 +69,17 @@ def dia_de_hoy():
     return (hoy - inicio).days + 1  # la fecha de inicio es el día 1
 
 
+def momento_actual():
+    hora = datetime.now(ZONA).hour
+    if hora < 12:
+        return "mañana"
+    if hora < 18:
+        return "tarde"
+    return "noche"
+
+
 def lema(p):
-    """La palabra 'principal' que se pregunta: 'puella, puellae (f.)' -> 'puella'."""
+    """'puella, puellae (f.)' -> 'puella'"""
     return p.get("lema") or p["lat"].split(",")[0].strip()
 
 
@@ -75,32 +94,28 @@ def se_parecen(a, b):
     return bool(significados(a["es"]) & significados(b["es"])) or lema(a) == lema(b)
 
 
-def palabras_del_dia(d):
-    return VOCAB[(d - 1) * PALABRAS_POR_DIA: d * PALABRAS_POR_DIA]
+def es_obvia(p):
+    """Palabras idénticas al español (rosa, poeta...) no sirven para un quiz."""
+    return lema(p).lower() in significados(p["es"])
 
 
-def palabras_aprendidas_antes(d):
-    return VOCAB[: max(0, (d - 1) * PALABRAS_POR_DIA)]
+def todas_las_palabras():
+    return [p for lec in LECCIONES for p in lec.get("palabras", [])]
 
 
-# ---------------------------------------------------------------- construir mensajes
-
-def mensaje_palabras(d, palabras):
-    lineas = [f"📜 <b>Día {d} · Palabras nuevas</b>", ""]
-    for i, p in enumerate(palabras, 1):
-        lineas.append(f"{i}. <b>{p['lat']}</b> — {p['es']}")
-        if p.get("ejemplo"):
-            lineas.append(f"    <i>{p['ejemplo']}</i> → {p['traduccion']}")
-    lineas += ["", "Léelas en voz alta 🗣️ y responde el quiz de abajo 👇"]
-    return "\n".join(lineas)
+def palabras_hasta(d):
+    """Palabras de las lecciones 1..d-1 (las ya aprendidas antes del día d)."""
+    return [p for lec in LECCIONES[: max(0, d - 1)] for p in lec.get("palabras", [])]
 
 
-def quiz_de_palabra(p, rng, inverso=False):
-    """Pregunta de opción múltiple: latín -> español (o al revés)."""
+# ---------------------------------------------------------------- quizzes de vocabulario
+
+def quiz_de_palabra(p, rng, inverso=False, pool=None):
+    vocab = pool if pool and len(pool) >= 12 else todas_las_palabras()
     if inverso:
-        candidatas = [q for q in VOCAB if "," in q["lat"] and not se_parecen(q, p)]
+        candidatas = [q for q in vocab if "," in q["lat"] and not se_parecen(q, p)]
     else:
-        candidatas = [q for q in VOCAB if not se_parecen(q, p)]
+        candidatas = [q for q in vocab if not se_parecen(q, p)]
     distractores = []
     for q in rng.sample(candidatas, len(candidatas)):
         if all(not se_parecen(q, x) for x in distractores):
@@ -116,72 +131,102 @@ def quiz_de_palabra(p, rng, inverso=False):
         pregunta = f"¿Qué significa «{lema(p)}»?"
         correcta = p["es"]
         opciones = [correcta] + [q["es"] for q in distractores]
+    opciones = list(dict.fromkeys(o[:100] for o in opciones))
+    correcta = correcta[:100]
     rng.shuffle(opciones)
     return {
-        "pregunta": pregunta,
+        "pregunta": pregunta[:300],
         "opciones": opciones,
         "correcta": opciones.index(correcta),
         "explicacion": f"{p['lat']} — {p['es']}"[:200],
     }
 
 
-def es_obvia(p):
-    """Palabras idénticas al español (rosa, poeta, luna...) no sirven para un quiz."""
-    return lema(p).lower() in significados(p["es"])
-
-
-def quizzes_de_palabras(palabras, n, rng):
+def quizzes_de_palabras(palabras, n, rng, pool=None):
+    """pool = palabras ya conocidas, de donde salen las opciones falsas."""
     utiles = [p for p in palabras if not es_obvia(p)] or palabras
     elegidas = rng.sample(utiles, min(n, len(utiles)))
-    quizzes = []
-    for i, p in enumerate(elegidas):
-        inverso = (i % 2 == 1) and "," in p["lat"]
-        quizzes.append(quiz_de_palabra(p, rng, inverso))
-    return quizzes
+    return [quiz_de_palabra(p, rng, inverso=(i % 2 == 1 and "," in p["lat"]), pool=pool)
+            for i, p in enumerate(elegidas)]
 
 
-def contenido_del_dia(d):
-    """Devuelve una lista de ('mensaje', texto) y ('quiz', dict) para el día d."""
-    rng = random.Random(d)  # mismo día -> mismas preguntas (reproducible)
+# ---------------------------------------------------------------- mensajes
+
+def mensaje_palabras(d, palabras):
+    lineas = [f"☀️ <b>Día {d} · Palabras nuevas</b>", ""]
+    for i, p in enumerate(palabras, 1):
+        lineas.append(f"{i}. <b>{p['lat']}</b> — {p['es']}")
+        if p.get("ejemplo"):
+            lineas.append(f"    <i>{p['ejemplo']}</i> → {p['traduccion']}")
+    lineas += ["", "Léelas en voz alta 🗣️ y responde 👇"]
+    return "\n".join(lineas)
+
+
+def mensaje_practica(practica):
+    lineas = ["✏️ <b>Traduce tú</b> (toca el recuadro gris para ver la respuesta)", ""]
+    for i, (origen, solucion) in enumerate(practica, 1):
+        lineas.append(f"{i}. {origen}")
+        lineas.append(f"    → <tg-spoiler>{solucion}</tg-spoiler>")
+    return "\n".join(lineas)
+
+
+def envio(d, momento):
+    """Lista de ('mensaje', texto) y ('quiz', dict) para el día d y el momento dado."""
+    rng = random.Random(d * 10 + MOMENTOS.index(momento))
     acciones = []
 
-    es_dia_leccion = (d - 1) % DIAS_ENTRE_LECCIONES == 0
-    n_leccion = (d - 1) // DIAS_ENTRE_LECCIONES
-    if es_dia_leccion and n_leccion < len(LECCIONES):
-        leccion = LECCIONES[n_leccion]
-        for texto in leccion["mensajes"]:
+    if d > len(LECCIONES):
+        # Se acabaron las lecciones: solo repaso de vocabulario en la tarde.
+        if momento == "tarde" and palabras_hasta(d):
+            print(f"⚠️  No hay lección para el día {d}: agrega un nuevo bloque. "
+                  f"Hoy solo se envía repaso de vocabulario.")
+            acciones.append(("mensaje", "🔁 <b>Repaso de vocabulario</b>\n\n"
+                                        "Mientras llegan nuevas lecciones, ¡a no olvidar lo aprendido!"))
+            acciones += [("quiz", q) for q in quizzes_de_palabras(palabras_hasta(d), PREGUNTAS_REPASO, rng)]
+        return acciones
+
+    lec = LECCIONES[d - 1]
+    es_repaso = lec.get("tipo") == "repaso"
+
+    if momento == "mañana":
+        for texto in lec["mensajes"]:
             acciones.append(("mensaje", texto))
-        if leccion.get("quizzes"):
-            acciones.append(("mensaje", "✍️ <b>Ejercicios de la lección</b>"))
-            for q in leccion["quizzes"]:
-                acciones.append(("quiz", q))
 
-    nuevas = palabras_del_dia(d)
-    if nuevas:
-        acciones.append(("mensaje", mensaje_palabras(d, nuevas)))
-    else:
-        print(f"⚠️  Se acabó el vocabulario (día {d}). Agrega más palabras a "
-              f"contenido/vocabulario.json. Hoy solo se enviará repaso.")
+    elif momento == "tarde":
+        palabras = lec.get("palabras", [])
+        if palabras:
+            acciones.append(("mensaje", mensaje_palabras(d, palabras)))
+            acciones += [("quiz", q) for q in quizzes_de_palabras(
+                palabras, PREGUNTAS_PALABRAS, rng, pool=palabras_hasta(d + 1))]
+        antiguas = palabras_hasta(d)
+        if es_repaso and len(antiguas) >= 4:
+            acciones.append(("mensaje", f"☀️ <b>Día {d} · Repaso de vocabulario</b>\n\n"
+                                        "Hoy no hay palabras nuevas: veamos cuántas recuerdas 🧠"))
+            acciones += [("quiz", q) for q in quizzes_de_palabras(antiguas, PREGUNTAS_REPASO, rng, pool=antiguas)]
 
-    antiguas = palabras_aprendidas_antes(d)
-    es_dia_repaso = d % DIAS_ENTRE_REPASOS == 0 and len(antiguas) >= 4
-    if es_dia_repaso or (not nuevas and antiguas):
-        acciones.append(("mensaje", "🔁 <b>Repaso</b> — palabras de días anteriores"))
-        acciones += [("quiz", q) for q in quizzes_de_palabras(antiguas, PREGUNTAS_REPASO, rng)]
-    elif nuevas and not es_dia_leccion:
-        acciones += [("quiz", q) for q in quizzes_de_palabras(nuevas, PREGUNTAS_DIARIAS, rng)]
-    elif nuevas and es_dia_leccion:
-        acciones += [("quiz", q) for q in quizzes_de_palabras(nuevas, 1, rng)]
+    elif momento == "noche":
+        if lec.get("quizzes"):
+            acciones.append(("mensaje", f"🌙 <b>Día {d} · Ejercicios</b> — {lec['titulo']}"))
+            acciones += [("quiz", q) for q in lec["quizzes"]]
+        if lec.get("practica"):
+            acciones.append(("mensaje", mensaje_practica(lec["practica"])))
 
+    return acciones
+
+
+def envio_completo(d):
+    acciones = []
+    for m in MOMENTOS:
+        acciones += envio(d, m)
     return acciones
 
 
 # ---------------------------------------------------------------- Telegram
 
 def llamar_telegram(metodo, datos):
-    token = os.environ["TELEGRAM_TOKEN"]
+    token = os.environ["TELEGRAM_TOKEN"].strip()
     url = f"https://api.telegram.org/bot{token}/{metodo}"
-    for intento in range(5):
+    for _ in range(5):
         r = requests.post(url, json=datos, timeout=30)
         respuesta = r.json()
         if respuesta.get("ok"):
@@ -195,7 +240,7 @@ def llamar_telegram(metodo, datos):
 
 
 def enviar(acciones):
-    chat_id = os.environ["TELEGRAM_CHAT_ID"]
+    chat_id = os.environ["TELEGRAM_CHAT_ID"].strip()
     for tipo, x in acciones:
         if tipo == "mensaje":
             llamar_telegram("sendMessage", {
@@ -236,24 +281,28 @@ def buscar_chat():
                 c = u[clave]["chat"]
                 chats[c["id"]] = c.get("title") or c.get("username") or c.get("first_name")
     if not chats:
-        print("No veo ningún chat. Agrega el bot al grupo, escribe un mensaje en el "
-              "grupo (por ejemplo /start) y vuelve a ejecutar esto.")
+        print("No veo ningún chat. Escribe en el grupo /start@usuario_de_tu_bot y vuelve a intentar.")
     for cid, nombre in chats.items():
         print(f"{nombre}: {cid}")
 
 
 # ---------------------------------------------------------------- validación
 
-ETIQUETAS_OK = r"</?(b|i|u|s|code|pre|blockquote)>"
+ETIQUETAS_OK = r"</?(b|i|u|s|code|pre|blockquote|tg-spoiler)>"
 
 
 def validar():
     errores = []
+    if not LECCIONES:
+        errores.append("No hay lecciones: falta contenido/bloque01.json")
 
     def revisar_html(texto, donde):
         sin_etiquetas = re.sub(ETIQUETAS_OK, "", texto)
         if "<" in sin_etiquetas or ">" in sin_etiquetas:
             errores.append(f"{donde}: tiene < o > sueltos (usa &lt; y &gt;)")
+        for etiqueta in ("b", "i", "pre", "tg-spoiler", "u", "code"):
+            if texto.count(f"<{etiqueta}>") != texto.count(f"</{etiqueta}>"):
+                errores.append(f"{donde}: etiqueta <{etiqueta}> sin cerrar")
         if len(texto) > 4096:
             errores.append(f"{donde}: mensaje demasiado largo ({len(texto)} > 4096)")
 
@@ -270,37 +319,44 @@ def validar():
         if not 0 <= q["correcta"] < len(q["opciones"]):
             errores.append(f"{donde}: 'correcta' fuera de rango")
         if len(q.get("explicacion", "")) > 200:
-            errores.append(f"{donde}: explicación de más de 200 caracteres")
+            errores.append(f"{donde}: explicación de más de 200 caracteres ({len(q['explicacion'])})")
 
-    for i, p in enumerate(VOCAB, 1):
-        for campo in ("lat", "es"):
-            if not p.get(campo):
-                errores.append(f"vocabulario #{i}: falta '{campo}'")
-        if p.get("ejemplo") and not p.get("traduccion"):
-            errores.append(f"vocabulario #{i} ({p.get('lat')}): ejemplo sin traducción")
-
-    for i, lec in enumerate(LECCIONES, 1):
-        for j, m in enumerate(lec["mensajes"], 1):
-            revisar_html(m, f"lección {i}, mensaje {j}")
-        for j, q in enumerate(lec.get("quizzes", []), 1):
-            revisar_quiz(q, f"lección {i}, quiz {j}")
-
-    dias_vocab = -(-len(VOCAB) // PALABRAS_POR_DIA)
-    dias_lecc = len(LECCIONES) * DIAS_ENTRE_LECCIONES
-    for d in range(1, max(dias_vocab, dias_lecc) + 1):
-        for tipo, x in contenido_del_dia(d):
-            if tipo == "mensaje":
-                revisar_html(x, f"día {d}")
-            else:
-                revisar_quiz(x, f"día {d} (quiz automático)")
+    vistas = {}
+    for d, lec in enumerate(LECCIONES, 1):
+        donde = f"día {d} ({lec.get('_archivo')})"
+        for campo in ("titulo", "mensajes"):
+            if not lec.get(campo):
+                errores.append(f"{donde}: falta '{campo}'")
+        for i, p in enumerate(lec.get("palabras", []), 1):
+            if not p.get("lat") or not p.get("es"):
+                errores.append(f"{donde}, palabra {i}: falta 'lat' o 'es'")
+                continue
+            if p.get("ejemplo") and not p.get("traduccion"):
+                errores.append(f"{donde}, palabra {p['lat']}: ejemplo sin traducción")
+            clave = p["lat"].lower()
+            if clave in vistas:
+                errores.append(f"{donde}: «{p['lat']}» ya estaba en el día {vistas[clave]}")
+            vistas[clave] = d
+        for par in lec.get("practica", []):
+            if len(par) != 2:
+                errores.append(f"{donde}: cada práctica debe ser [frase, solución]")
+        for m in MOMENTOS:
+            acciones = envio(d, m)
+            if len(acciones) > 18:
+                errores.append(f"{donde}: demasiados mensajes en la {m} ({len(acciones)})")
+            for tipo, x in acciones:
+                if tipo == "mensaje":
+                    revisar_html(x, f"{donde}, {m}")
+                else:
+                    revisar_quiz(x, f"{donde}, {m}")
 
     if errores:
         print("❌ Se encontraron problemas:")
         for e in errores:
             print("  -", e)
         return False
-    print(f"✅ Contenido correcto: {len(VOCAB)} palabras ({dias_vocab} días) y "
-          f"{len(LECCIONES)} lecciones ({dias_lecc} días).")
+    print(f"✅ Contenido correcto: {len(LECCIONES)} lecciones en {', '.join(ARCHIVOS)}; "
+          f"{len(todas_las_palabras())} palabras.")
     return True
 
 
@@ -309,6 +365,8 @@ def validar():
 def main():
     ap = argparse.ArgumentParser(description="Bot de latín para Telegram")
     ap.add_argument("--dia", type=int, help="día a enviar (por defecto: hoy)")
+    ap.add_argument("--momento", choices=MOMENTOS + ("todo", "auto"), default="auto",
+                    help="qué envío del día (por defecto: según la hora)")
     ap.add_argument("--prueba", action="store_true", help="mostrar sin enviar")
     ap.add_argument("--validar", action="store_true", help="revisar el contenido")
     ap.add_argument("--buscar-chat", action="store_true", help="mostrar chat_id de grupos")
@@ -325,16 +383,27 @@ def main():
         print(f"El curso todavía no empieza (comienza el {CONFIG['fecha_inicio']}).")
         return
 
-    acciones = contenido_del_dia(d)
+    momento = args.momento
+    if momento == "auto":
+        momento = momento_actual()
+        if args.prueba:
+            momento = "todo"
+    if MODO == "todo_junto" and momento in MOMENTOS:
+        if momento != "mañana":
+            print("Modo 'todo_junto': todo se envía en la mañana. Nada que enviar ahora.")
+            return
+        momento = "todo"
+
+    acciones = envio_completo(d) if momento == "todo" else envio(d, momento)
     if not acciones:
-        print(f"No hay contenido para el día {d}.")
+        print(f"No hay nada que enviar (día {d}, {momento}).")
         return
 
     if args.prueba:
         mostrar(acciones)
     else:
         enviar(acciones)
-        print(f"✅ Día {d} enviado ({len(acciones)} mensajes).")
+        print(f"✅ Día {d} ({momento}) enviado: {len(acciones)} mensajes.")
 
 
 if __name__ == "__main__":

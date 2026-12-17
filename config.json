@@ -1,9 +1,7 @@
 {
-  "fecha_inicio": "2027-01-04",
+  "fecha_inicio": "2026-12-16",
   "zona_horaria": "America/Santiago",
-  "palabras_por_dia": 5,
-  "dias_entre_lecciones": 5,
-  "dias_entre_repasos": 7,
-  "preguntas_diarias": 2,
-  "preguntas_repaso": 5
+  "modo": "diferido",
+  "preguntas_palabras": 2,
+  "preguntas_repaso_vocabulario": 5
 }
