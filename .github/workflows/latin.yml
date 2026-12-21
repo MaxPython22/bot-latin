@@ -2,10 +2,10 @@ name: Latín diario
 
 on:
   schedule:
-    # Horas en UTC. En verano Chile = UTC-3; en invierno = UTC-4 (todo llega 1 hora antes).
-    - cron: "17 12 * * *"   # 🌅 mañana: 9:17 en Chile (verano)
-    - cron: "17 17 * * *"   # ☀️ tarde: 14:17 en Chile (verano)
-    - cron: "17 23 * * *"   # 🌙 noche: 20:17 en Chile (verano)
+    # El bot se despierta cada hora (en el minuto 17) y envía lo que falte de hoy.
+    # Horas en UTC: cubren de 7:00 a 23:59 en Chile, en verano y en invierno.
+    - cron: "17 10-23 * * *"
+    - cron: "17 0-3 * * *"
   workflow_dispatch:
     inputs:
       dia:
@@ -16,6 +16,14 @@ on:
         type: choice
         options: [todo, mañana, tarde, noche]
         default: todo
+
+# Nunca corren dos a la vez, así no se duplican envíos.
+concurrency:
+  group: latin
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # para guardar el registro de envíos (estado/enviados.txt)
 
 jobs:
   enviar:
@@ -39,13 +47,25 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DIA: ${{ github.event.inputs.dia }}
           MOMENTO: ${{ github.event.inputs.momento }}
-          HORARIO: ${{ github.event.schedule }}
         run: |
-          case "$HORARIO" in
-            "17 12 * * *") MOMENTO="mañana" ;;
-            "17 17 * * *") MOMENTO="tarde" ;;
-            "17 23 * * *") MOMENTO="noche" ;;
-          esac
-          ARGS="--momento ${MOMENTO:-todo}"
-          if [ -n "$DIA" ]; then ARGS="$ARGS --dia $DIA"; fi
-          python bot.py $ARGS
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python bot.py --automatico
+          else
+            ARGS="--momento ${MOMENTO:-todo}"
+            if [ -n "$DIA" ]; then ARGS="$ARGS --dia $DIA"; fi
+            python bot.py $ARGS
+          fi
+
+      - name: Guardar registro de envíos
+        if: always()
+        run: |
+          if [ -f estado/enviados.txt ]; then
+            git config user.name "bot-latin"
+            git config user.email "bot-latin@users.noreply.github.com"
+            git add estado/enviados.txt
+            if ! git diff --cached --quiet; then
+              git commit -m "Registro de envíos"
+              git pull --rebase
+              git push
+            fi
+          fi
