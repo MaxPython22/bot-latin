@@ -11,7 +11,7 @@
    {
     "lat": "puella, puellae (f.)",
     "es": "niña, muchacha",
-    "ejemplo": "Puella in via est.",
+    "ejemplo": "Puella in viā est.",
     "traduccion": "La niña está en el camino."
    },
    {
@@ -377,7 +377,7 @@
   ],
   "practica": [
    [
-    "Puellae cum regina in insulā sunt.",
+    "Puellae cum reginā in insulā sunt.",
     "Las niñas están con la reina en la isla."
    ],
    [
@@ -395,7 +395,7 @@
   "tipo": "leccion",
   "mensajes": [
    "🌅 <b>Día 5 · El verbo más importante: <i>sum</i></b>\n\n<i>sum, esse, fui</i> = ser, estar. Es irregular, como en español.\n\n<pre>sum      yo soy / estoy\nes       tú eres\nest      él / ella es\nsumus    nosotros somos\nestis    vosotros sois (ustedes son)\nsunt     ellos son</pre>\n\n📌 <i>est</i> y <i>sunt</i> también significan «hay»: <i>In silvā aqua est.</i> → En el bosque hay agua.",
-   "⚖️ <b>Regla clave</b>\n\nCon <i>sum</i> no hay complemento directo: lo que va después también está en <b>nominativo</b>.\n\n• <i>Sicilia insula est.</i> → Sicilia es una isla. (<i>insula</i>, ¡no <i>insulam</i>!)\n• <i>Poetae sumus.</i> → Somos poetas.\n• <i>Ubi es? In viā sum.</i> → ¿Dónde estás? Estoy en la calle.\n\n🎓 <b>Dato:</b> el pronombre (yo, tú…) casi nunca se escribe, porque la terminación ya lo indica: <i>sum</i> ya quiere decir «yo soy»."
+   "⚖️ <b>Regla clave</b>\n\nCon <i>sum</i> no hay complemento directo: lo que va después también está en <b>nominativo</b>.\n\n• <i>Sicilia insula est.</i> → Sicilia es una isla. (<i>insula</i>, ¡no <i>insulam</i>!)\n• <i>Poetae sumus.</i> → Somos poetas.\n• <i>Ubi es? In viā sum.</i> → ¿Dónde estás? Estoy en la calle.\n\n🎓 <b>Dato:</b> el pronombre (yo, tú…) casi nunca se escribe, porque la terminación ya lo indica: <i>sum</i> ya quiere decir «yo soy».\n\n📌 <b>Sobre la rayita (ā):</b> igual que en el libro de Schnitzler, la marcamos en el <b>ablativo singular de la 1.ª declinación</b> (<i>in silvā, cum reginā</i>), para no confundirlo con el nominativo (<i>silva, regina</i>). Los romanos no la escribían: es solo una ayuda para estudiar."
   ],
   "palabras": [
    {
@@ -590,28 +590,51 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 7 · Repaso</b>\n\n¡Primera semana lista! 🎉 Hoy no hay materia nueva. Repasemos:\n\n<b>1.ª declinación</b> (<i>rosa</i>):\n<pre>         Sing.    Plural\nNom.     rosa     rosae\nGen.     rosae    rosarum\nDat.     rosae    rosis\nAcus.    rosam    rosas\nAbl.     rosā     rosis</pre>\n\n<b>Verbos</b>:\n<pre>sum     amo\nes      amas\nest     amat\nsumus   amamus\nestis   amatis\nsunt    amant</pre>",
-   "🧠 <b>Las 3 ideas clave de la semana</b>\n\n1. La <b>terminación</b> dice la función, no el orden.\n2. Con <i>sum</i>, el predicado va en <b>nominativo</b>.\n3. <i>in</i> + ablativo = «en»; <i>in</i> + acusativo = «hacia».\n\nEn la tarde: repaso de palabras. En la noche: ejercicios de toda la semana 💪"
+   "🧠 <b>Las 3 ideas clave de la semana</b>\n\n1. La <b>terminación</b> dice la función, no el orden.\n2. Con <i>sum</i>, el predicado va en <b>nominativo</b>.\n3. <i>in</i> + ablativo = «en»; <i>in</i> + acusativo = «hacia».\n\nEn la tarde: repaso de palabras. En la noche: ejercicios de toda la semana 💪",
+   "📖 <b>Lectura de la semana 1: La reina y el poeta</b>\n\n<i>Regina in insulā est. Filia reginae rosas amat et rosas spectat. Poeta in silvā est. Poeta reginam et filiam reginae laudat. Regina poetae pecuniam dat; filia poetae rosas dat. Ubi sunt agricolae? Agricolae in insulā non sunt, sed in terrā; agricolae terram amant.</i>\n\n📝 <b>Ayudas:</b> todas las palabras ya las conoces. Fíjate en los casos: <i>reginae</i> aparece como genitivo y como dativo.\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>La reina está en la isla. La hija de la reina ama las rosas y mira las rosas. El poeta está en el bosque. El poeta alaba a la reina y a la hija de la reina. La reina le da dinero al poeta; la hija le da rosas al poeta. ¿Dónde están los agricultores? Los agricultores no están en la isla, sino en tierra firme; los agricultores aman la tierra.</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
-    "pregunta": "¿Qué caso es «puellarum»?",
+    "pregunta": "📖 Según la lectura, ¿qué le da la reina al poeta?",
     "opciones": [
-     "Genitivo plural",
-     "Acusativo plural",
-     "Ablativo singular",
-     "Dativo plural"
+     "Dinero",
+     "Una isla",
+     "Agua",
+     "Rosas"
     ],
     "correcta": 0,
+    "explicacion": "Regina poetae pecuniam dat."
+   },
+   {
+    "pregunta": "📖 ¿Dónde están los agricultores?",
+    "opciones": [
+     "En tierra firme, no en la isla",
+     "En el bosque",
+     "Con la reina",
+     "En la isla"
+    ],
+    "correcta": 0,
+    "explicacion": "Agricolae in insulā non sunt, sed in terrā."
+   },
+   {
+    "pregunta": "¿Qué caso es «puellarum»?",
+    "opciones": [
+     "Ablativo singular",
+     "Genitivo plural",
+     "Acusativo plural",
+     "Dativo plural"
+    ],
+    "correcta": 1,
     "explicacion": "-arum = genitivo plural."
    },
    {
     "pregunta": "Traduce: «Poeta reginae rosas dat».",
     "opciones": [
      "El poeta le da rosas a la reina",
+     "La reina le da rosas al poeta",
      "El poeta de la reina da rosas",
-     "Los poetas dan rosas",
-     "La reina le da rosas al poeta"
+     "Los poetas dan rosas"
     ],
     "correcta": 0,
     "explicacion": "poeta = sujeto; reginae = dativo; rosas = acusativo."
@@ -619,34 +642,34 @@
    {
     "pregunta": "Completa: «Puellae in silvā ___» (están).",
     "opciones": [
+     "sumus",
      "estis",
      "sunt",
-     "sumus",
      "est"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "Sujeto plural → sunt."
    },
    {
     "pregunta": "¿Cómo se dice «vosotros amáis»?",
     "opciones": [
-     "amatis",
-     "amant",
+     "amas",
      "amamus",
-     "amas"
+     "amatis",
+     "amant"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "-tis = vosotros."
    },
    {
     "pregunta": "¿Qué significa «cum agricolis»?",
     "opciones": [
-     "a los agricultores",
-     "los agricultores",
      "con los agricultores",
-     "de los agricultores"
+     "los agricultores",
+     "de los agricultores",
+     "a los agricultores"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "cum + ablativo plural."
    }
   ],
@@ -704,32 +727,32 @@
    {
     "pregunta": "¿Cuál es el acusativo plural de «amicus»?",
     "opciones": [
+     "amicos",
      "amicis",
      "amicorum",
-     "amicos",
      "amici"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "-os = acusativo plural."
    },
    {
     "pregunta": "¿Cuál es el vocativo de «Marcus»?",
     "opciones": [
-     "Marce",
-     "Marco",
      "Marcus",
-     "Marci"
+     "Marce",
+     "Marci",
+     "Marco"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Los masculinos en -us hacen el vocativo en -e."
    },
    {
     "pregunta": "¿Qué caso es «equorum»?",
     "opciones": [
      "Genitivo plural",
+     "Dativo plural",
      "Nominativo plural",
-     "Acusativo plural",
-     "Dativo plural"
+     "Acusativo plural"
     ],
     "correcta": 0,
     "explicacion": "-orum = genitivo plural: «de los caballos»."
@@ -737,10 +760,10 @@
    {
     "pregunta": "Traduce: «Servi domino equum dant».",
     "opciones": [
-     "El amo les da un caballo a los esclavos",
+     "Los caballos del amo son esclavos",
      "Los esclavos le dan un caballo al amo",
-     "El esclavo da un caballo al amo",
-     "Los caballos del amo son esclavos"
+     "El amo les da un caballo a los esclavos",
+     "El esclavo da un caballo al amo"
     ],
     "correcta": 1,
     "explicacion": "servi = sujeto plural; domino = dativo; equum = acusativo."
@@ -796,21 +819,21 @@
    {
     "pregunta": "¿Cuál es el genitivo singular de «ager»?",
     "opciones": [
-     "agri",
      "ageri",
-     "agrum",
-     "agris"
+     "agri",
+     "agris",
+     "agrum"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "ager pierde la e: ager, agri."
    },
    {
     "pregunta": "¿Cuál es el acusativo singular de «puer»?",
     "opciones": [
-     "pueri",
+     "puer",
      "puerum",
-     "purum",
-     "puer"
+     "pueri",
+     "purum"
     ],
     "correcta": 1,
     "explicacion": "puer conserva la e: puer, pueri, puerum."
@@ -819,22 +842,22 @@
     "pregunta": "Traduce: «Magister pueris libros dat».",
     "opciones": [
      "Los niños le dan libros al maestro",
+     "Los libros del maestro",
      "El maestro les da libros a los niños",
-     "El maestro le da un libro al niño",
-     "Los libros del maestro"
+     "El maestro le da un libro al niño"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "pueris = dativo plural; libros = acusativo plural."
    },
    {
     "pregunta": "¿Cómo se dice «de los hombres»?",
     "opciones": [
-     "viros",
      "virorum",
-     "viri",
-     "viris"
+     "viris",
+     "viros",
+     "viri"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Genitivo plural: virorum."
    }
   ],
@@ -858,7 +881,7 @@
   "tipo": "leccion",
   "mensajes": [
    "🌅 <b>Día 10 · Los neutros en -um</b>\n\nPalabras en <b>-um</b> con genitivo en <b>-i</b>: <i>bellum, belli</i> (guerra). Son de género <b>neutro</b> (ni masculino ni femenino).\n\n<pre>         Singular   Plural\nNom.     bellum     bella\nGen.     belli      bellorum\nDat.     bello      bellis\nAcus.    bellum     bella\nAbl.     bello      bellis</pre>",
-   "🥇 <b>La regla de oro de los neutros</b> (sirve para TODAS las declinaciones)\n\n1. Nominativo y acusativo son <b>siempre iguales</b>.\n2. En plural terminan en <b>-a</b>.\n\n⚠️ <i>bella</i> no es «bella» ni una palabra de la 1.ª declinación: es «las guerras» 😅\n\n🔎 <i>Si vis pacem, para bellum.</i> → Si quieres la paz, prepara la guerra.\n🔎 <i>Dona populo grata sunt.</i> → Los regalos son agradables para el pueblo.\n🔎 <i>Periculum in mora.</i> → El peligro está en la demora."
+   "🥇 <b>La regla de oro de los neutros</b> (sirve para TODAS las declinaciones)\n\n1. Nominativo y acusativo son <b>siempre iguales</b>.\n2. En plural terminan en <b>-a</b>.\n\n⚠️ <i>bella</i> no es «bella» ni una palabra de la 1.ª declinación: es «las guerras» 😅\n\n🔎 <i>Si vis pacem, para bellum.</i> → Si quieres la paz, prepara la guerra.\n🔎 <i>Dona populo grata sunt.</i> → Los regalos son agradables para el pueblo.\n🔎 <i>Periculum in morā.</i> → El peligro está en la demora."
   ],
   "palabras": [
    {
@@ -888,21 +911,21 @@
    {
     "pregunta": "¿Cuál es el acusativo plural de «donum»?",
     "opciones": [
-     "donos",
-     "donis",
      "dona",
-     "donas"
+     "donas",
+     "donis",
+     "donos"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Neutro: nominativo y acusativo plural en -a."
    },
    {
     "pregunta": "Traduce: «Bella sunt».",
     "opciones": [
      "Hay guerras",
-     "Es bella",
+     "La guerra es",
      "Son bellas",
-     "La guerra es"
+     "Es bella"
     ],
     "correcta": 0,
     "explicacion": "bella = plural de bellum; sunt = hay / son."
@@ -911,9 +934,9 @@
     "pregunta": "«Verbum» en la frase «Poeta verbum laudat» es…",
     "opciones": [
      "acusativo singular",
-     "genitivo",
+     "solo nominativo",
      "dativo",
-     "solo nominativo"
+     "genitivo"
     ],
     "correcta": 0,
     "explicacion": "Neutro: la misma forma sirve de nominativo y acusativo; aquí es lo alabado."
@@ -921,23 +944,23 @@
    {
     "pregunta": "¿Qué caso es «periculorum»?",
     "opciones": [
-     "Genitivo plural",
+     "Acusativo plural",
      "Nominativo plural",
-     "Dativo plural",
-     "Acusativo plural"
+     "Genitivo plural",
+     "Dativo plural"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "-orum = genitivo plural: «de los peligros»."
    },
    {
     "pregunta": "Completa: «Agricolae in ___ habitant» (en los pueblos).",
     "opciones": [
-     "oppidis",
+     "oppidorum",
      "oppida",
      "oppidum",
-     "oppidorum"
+     "oppidis"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "in + ablativo plural: oppidis."
    }
   ],
@@ -992,9 +1015,9 @@
     "pregunta": "Elige: «nauta ___» (bueno).",
     "opciones": [
      "bona",
-     "boni",
+     "bonum",
      "bonus",
-     "bonum"
+     "boni"
     ],
     "correcta": 2,
     "explicacion": "nauta es masculino: nauta bonus."
@@ -1002,34 +1025,34 @@
    {
     "pregunta": "Elige: «dona ___» (grandes).",
     "opciones": [
-     "magnas",
      "magni",
-     "magnos",
-     "magna"
+     "magnas",
+     "magna",
+     "magnos"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "dona es neutro plural → magna."
    },
    {
     "pregunta": "Traduce: «Puer parvus librum magnum portat».",
     "opciones": [
-     "El niño grande lleva un libro pequeño",
      "Los niños pequeños llevan libros",
-     "El niño pequeño lleva un libro grande",
-     "El libro del niño es grande"
+     "El libro del niño es grande",
+     "El niño grande lleva un libro pequeño",
+     "El niño pequeño lleva un libro grande"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "parvus va con puer; magnum con librum."
    },
    {
     "pregunta": "Completa: «Puellae ___ rosas dant» (las niñas buenas).",
     "opciones": [
-     "bonas",
-     "boni",
      "bonae",
-     "bona"
+     "bonas",
+     "bona",
+     "boni"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "puellae: nominativo femenino plural → bonae."
    }
   ],
@@ -1083,45 +1106,45 @@
    {
     "pregunta": "¿Cuál es el femenino de «pulcher»?",
     "opciones": [
-     "pulchrum",
-     "pulchrae",
      "pulchera",
-     "pulchra"
+     "pulchrum",
+     "pulchra",
+     "pulchrae"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "pulcher pierde la e: pulcher, pulchra, pulchrum."
    },
    {
     "pregunta": "¿Cuál es el femenino de «liber» (libre)?",
     "opciones": [
+     "liberum",
      "libera",
      "libra",
-     "libri",
-     "liberum"
+     "libri"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "liber conserva la e: liber, libera, liberum."
    },
    {
     "pregunta": "Traduce: «Via longa est».",
     "opciones": [
-     "El camino largo",
-     "Los caminos son largos",
      "El camino es largo",
-     "Es un camino libre"
+     "Los caminos son largos",
+     "Es un camino libre",
+     "El camino largo"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Con est el adjetivo va en nominativo."
    },
    {
     "pregunta": "¿Qué palabra NO viene de «novus»?",
     "opciones": [
+     "novedad",
      "novato",
      "lunes",
-     "nuevo",
-     "novedad"
+     "nuevo"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "Lunes viene de luna (dies Lunae)."
    }
   ],
@@ -1176,8 +1199,8 @@
     "pregunta": "¿Cómo se dice «nosotros vemos»?",
     "opciones": [
      "videmus",
-     "vident",
      "videtis",
+     "vident",
      "videmos"
     ],
     "correcta": 0,
@@ -1186,45 +1209,45 @@
    {
     "pregunta": "«Habent» significa…",
     "opciones": [
-     "tener",
      "tenemos",
      "ellos tienen",
-     "él tiene"
+     "él tiene",
+     "tener"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "-nt = ellos."
    },
    {
     "pregunta": "¿De qué conjugación es «timere»?",
     "opciones": [
-     "Segunda (-ēre)",
-     "Es irregular",
+     "Primera (-āre)",
      "No es verbo",
-     "Primera (-āre)"
+     "Es irregular",
+     "Segunda (-ēre)"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "Infinitivo en -ēre → 2.ª conjugación."
    },
    {
     "pregunta": "Traduce: «Magister pueros docet».",
     "opciones": [
-     "El maestro ve a los niños",
      "El maestro enseña a los niños",
      "Los niños enseñan al maestro",
+     "El maestro ve a los niños",
      "El niño enseña al maestro"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "magister = sujeto; pueros = acusativo plural."
    },
    {
     "pregunta": "Completa: «Tu periculum non ___» (temes).",
     "opciones": [
-     "timet",
      "timeo",
      "timent",
-     "times"
+     "times",
+     "timet"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "-s = tú: times."
    }
   ],
@@ -1248,63 +1271,86 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 14 · Repaso</b>\n\n¡Dos semanas! 🎉 Repasemos la <b>2.ª declinación</b>:\n\n<pre>         Masc.      Neutro\nNom.     dominus    bellum\nGen.     domini     belli\nDat.     domino     bello\nAcus.    dominum    bellum\nAbl.     domino     bello\n         ---- plural ----\nNom.     domini     bella\nGen.     dominorum  bellorum\nDat.     dominis    bellis\nAcus.    dominos    bella\nAbl.     dominis    bellis</pre>",
-   "🧠 <b>Recuerda</b>\n\n• Palabras en <b>-er</b>: <i>puer, pueri</i> (conserva la e) · <i>ager, agri</i> (la pierde).\n• <b>Neutros</b>: nominativo = acusativo; plural en <b>-a</b>.\n• <b>Adjetivos</b>: <i>bonus, bona, bonum</i>, que concuerdan en género, número y caso.\n• <b>Verbos</b>: <i>amo, amas…</i> (1.ª) · <i>moneo, mones…</i> (2.ª)\n\nEn la noche: ejercicios de todo esto 💪"
+   "🧠 <b>Recuerda</b>\n\n• Palabras en <b>-er</b>: <i>puer, pueri</i> (conserva la e) · <i>ager, agri</i> (la pierde).\n• <b>Neutros</b>: nominativo = acusativo; plural en <b>-a</b>.\n• <b>Adjetivos</b>: <i>bonus, bona, bonum</i>, que concuerdan en género, número y caso.\n• <b>Verbos</b>: <i>amo, amas…</i> (1.ª) · <i>moneo, mones…</i> (2.ª)\n\nEn la noche: ejercicios de todo esto 💪",
+   "📖 <b>Lectura de la semana 2: El buen maestro</b>\n\n<i>In oppido parvo est magister bonus. Magister multos libros novos habet et pueros docet. Pueri magistrum amant et verba magistri laudant. Sed in agro est vir malus. Vir malus equos amicorum spectat. Magister pueros monet: «Periculum magnum est!» Pueri virum malum vident et timent.</i>\n\n📝 <b>Ayudas:</b> todas las palabras ya las conoces. Ojo con <i>multos libros novos</i>: los tres en acusativo plural.\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>En un pueblo pequeño hay un buen maestro. El maestro tiene muchos libros nuevos y enseña a los niños. Los niños aman al maestro y alaban las palabras del maestro. Pero en el campo hay un hombre malo. El hombre malo mira los caballos de los amigos. El maestro advierte a los niños: «¡El peligro es grande!». Los niños ven al hombre malo y tienen miedo.</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
+    "pregunta": "📖 ¿Qué tiene el maestro?",
+    "opciones": [
+     "Un campo grande",
+     "Muchos caballos",
+     "Muchos amigos malos",
+     "Muchos libros nuevos"
+    ],
+    "correcta": 3,
+    "explicacion": "Magister multos libros novos habet."
+   },
+   {
+    "pregunta": "📖 ¿Dónde está el hombre malo?",
+    "opciones": [
+     "En la isla",
+     "En el campo",
+     "En la escuela",
+     "En el pueblo"
+    ],
+    "correcta": 1,
+    "explicacion": "Sed in agro est vir malus."
+   },
+   {
     "pregunta": "¿Cuál es el acusativo plural de «servus»?",
     "opciones": [
-     "servos",
-     "servi",
      "servorum",
-     "servis"
+     "servis",
+     "servi",
+     "servos"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "-os = acusativo plural."
    },
    {
     "pregunta": "Elige: «bella ___» (largas).",
     "opciones": [
      "longas",
+     "longae",
      "longi",
-     "longa",
-     "longae"
+     "longa"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "bella es neutro plural → longa."
    },
    {
     "pregunta": "¿Cómo se dice «vosotros tenéis»?",
     "opciones": [
-     "habemus",
-     "habent",
      "habes",
-     "habetis"
+     "habetis",
+     "habemus",
+     "habent"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "-tis = vosotros."
    },
    {
     "pregunta": "Traduce: «Pueri magistrum bonum laudant».",
     "opciones": [
-     "Los buenos niños alaban al maestro",
-     "Los niños alaban al buen maestro",
      "El niño alaba al buen maestro",
-     "El buen maestro alaba a los niños"
+     "El buen maestro alaba a los niños",
+     "Los niños alaban al buen maestro",
+     "Los buenos niños alaban al maestro"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "bonum concuerda con magistrum (acusativo)."
    },
    {
     "pregunta": "¿Qué caso es «agrorum»?",
     "opciones": [
-     "Dativo plural",
      "Ablativo plural",
-     "Acusativo plural",
-     "Genitivo plural"
+     "Genitivo plural",
+     "Dativo plural",
+     "Acusativo plural"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "-orum = genitivo plural."
    }
   ],
@@ -1362,21 +1408,21 @@
    {
     "pregunta": "¿Cuál es el imperativo singular de «laborare»?",
     "opciones": [
-     "laborat",
      "laborate!",
-     "laboro",
-     "labora!"
+     "laborat",
+     "labora!",
+     "laboro"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "Se quita -re: labora!"
    },
    {
     "pregunta": "¿Cómo se dice «¡Quédense, amigos!»?",
     "opciones": [
-     "Manemus, amici!",
-     "Manete, amici!",
      "Manent, amici!",
-     "Mane, amici!"
+     "Manete, amici!",
+     "Mane, amici!",
+     "Manemus, amici!"
     ],
     "correcta": 1,
     "explicacion": "Imperativo plural: mane- + -te."
@@ -1386,21 +1432,21 @@
     "opciones": [
      "El error es inhumano",
      "Los humanos yerran",
-     "Errar es humano",
-     "Hay que errar"
+     "Hay que errar",
+     "Errar es humano"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "errare es infinitivo: «errar»."
    },
    {
     "pregunta": "En «Specta, amice!», ¿qué caso es «amice»?",
     "opciones": [
-     "Genitivo",
-     "Vocativo",
+     "Nominativo",
      "Acusativo",
-     "Nominativo"
+     "Genitivo",
+     "Vocativo"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "Se llama a alguien: vocativo en -e."
    }
   ],
@@ -1465,45 +1511,45 @@
    {
     "pregunta": "Completa: «sine ___» (sin amigos).",
     "opciones": [
-     "amicorum",
      "amicis",
      "amicos",
+     "amicorum",
      "amici"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "sine + ablativo plural: amicis."
    },
    {
     "pregunta": "Traduce: «Servi ex oppido ambulant».",
     "opciones": [
-     "Los esclavos caminan en el pueblo",
      "Los esclavos caminan hacia el pueblo",
-     "El esclavo camina sin el pueblo",
-     "Los esclavos caminan desde el pueblo"
+     "Los esclavos caminan en el pueblo",
+     "Los esclavos caminan desde el pueblo",
+     "El esclavo camina sin el pueblo"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "ex + ablativo = desde dentro, fuera de."
    },
    {
     "pregunta": "¿Cuál es la correcta?",
     "opciones": [
      "a oppido",
+     "ab oppido",
      "ab oppidum",
-     "ad oppido",
-     "ab oppido"
+     "ad oppido"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "Ante vocal se usa ab; y va con ablativo."
    },
    {
     "pregunta": "¿Qué significa «per silvam»?",
     "opciones": [
-     "en el bosque",
      "hacia el bosque",
      "a través del bosque",
-     "sin bosque"
+     "sin bosque",
+     "en el bosque"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "per + acusativo: a través de."
    }
   ],
@@ -1557,56 +1603,56 @@
    {
     "pregunta": "¿Cómo se dice «yo amaba»?",
     "opciones": [
-     "amabam",
+     "amo",
      "amabo",
-     "amabat",
-     "amo"
+     "amabam",
+     "amabat"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "Imperfecto: ama-ba-m."
    },
    {
     "pregunta": "«Erant» significa…",
     "opciones": [
-     "ellos serán",
-     "ellos son",
      "ellos eran / estaban",
-     "él era"
+     "él era",
+     "ellos son",
+     "ellos serán"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Imperfecto de sum: eram, eras, erat… erant."
    },
    {
     "pregunta": "Completa: «Pueri saepe ___» (luchaban).",
     "opciones": [
-     "pugnabat",
      "pugnabant",
-     "pugnant",
-     "pugnabunt"
+     "pugnabunt",
+     "pugnabat",
+     "pugnant"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Plural, imperfecto: pugna-ba-nt."
    },
    {
     "pregunta": "Traduce: «Poeta fabulas narrabat».",
     "opciones": [
-     "El poeta contará historias",
-     "El poeta contaba historias",
+     "El poeta cuenta historias",
      "Los poetas contaban historias",
-     "El poeta cuenta historias"
+     "El poeta contaba historias",
+     "El poeta contará historias"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "narrabat = contaba (imperfecto, singular)."
    },
    {
     "pregunta": "¿Qué nombre le daba Andrés Bello al imperfecto?",
     "opciones": [
      "Presente",
-     "Pospretérito",
      "Co-pretérito",
-     "Antefuturo"
+     "Antefuturo",
+     "Pospretérito"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "Bello: co-pretérito, algo simultáneo a otro hecho pasado."
    }
   ],
@@ -1660,43 +1706,43 @@
    {
     "pregunta": "¿Cómo se dice «amaremos»?",
     "opciones": [
-     "amabimus",
-     "amabitis",
+     "amabamus",
      "amamus",
-     "amabamus"
+     "amabitis",
+     "amabimus"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "Futuro: ama-bi-mus."
    },
    {
     "pregunta": "«Erit» significa…",
     "opciones": [
-     "será",
-     "serán",
      "era",
-     "es"
+     "serán",
+     "es",
+     "será"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "Futuro de sum: ero, eris, erit."
    },
    {
     "pregunta": "¿Qué forma es «videbant»?",
     "opciones": [
-     "Futuro: verán",
      "Futuro: veré",
      "Imperfecto: veían",
+     "Futuro: verán",
      "Presente: ven"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "-ba- = imperfecto."
    },
    {
     "pregunta": "Completa: «Cras amicos ___» (esperaré).",
     "opciones": [
-     "exspectabit",
-     "exspectabo",
      "exspecto",
-     "exspectabam"
+     "exspectabo",
+     "exspectabam",
+     "exspectabit"
     ],
     "correcta": 1,
     "explicacion": "1.ª persona futuro: -bo."
@@ -1705,11 +1751,11 @@
     "pregunta": "Traduce: «Hodie laboramus, cras ambulabimus».",
     "opciones": [
      "Hoy trabajábamos, mañana paseábamos",
-     "Hoy trabajaremos, mañana paseamos",
+     "Hoy trabajamos, mañana pasearemos",
      "Siempre trabajamos y paseamos",
-     "Hoy trabajamos, mañana pasearemos"
+     "Hoy trabajaremos, mañana paseamos"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "laboramus = presente; ambulabimus = futuro."
    }
   ],
@@ -1763,43 +1809,43 @@
    {
     "pregunta": "¿Cuál es el primer paso para traducir?",
     "opciones": [
+     "Buscar el verbo",
      "Traducir la primera palabra",
      "Buscar el vocativo",
-     "Buscar el adjetivo",
-     "Buscar el verbo"
+     "Buscar el adjetivo"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "El verbo da la persona y ayuda a encontrar el sujeto."
    },
    {
     "pregunta": "En «Pueros magister videt», ¿cuál es el sujeto?",
     "opciones": [
+     "pueros",
      "No hay sujeto",
      "magister",
-     "pueros",
      "videt"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "videt es singular; magister es nominativo singular."
    },
    {
     "pregunta": "Traduce: «Reginae filia nautis aquam dat».",
     "opciones": [
-     "Las reinas dan agua a la hija",
      "La hija de la reina da agua a los marineros",
+     "Los marineros dan agua a la hija de la reina",
      "La reina da agua a la hija de los marineros",
-     "Los marineros dan agua a la hija de la reina"
+     "Las reinas dan agua a la hija"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Verbo dat (singular) → sujeto filia; reginae = genitivo; nautis = dativo."
    },
    {
     "pregunta": "En «Amicos poetae laudamus», ¿quién alaba?",
     "opciones": [
-     "Los amigos",
+     "El poeta",
      "Nosotros",
-     "Ellos",
-     "El poeta"
+     "Los amigos",
+     "Ellos"
     ],
     "correcta": 1,
     "explicacion": "laudamus = nosotros alabamos; amicos es acusativo."
@@ -1855,32 +1901,32 @@
    {
     "pregunta": "¿Cuál es la raíz de «miles, militis»?",
     "opciones": [
-     "milit-",
      "mil-",
+     "milit-",
      "milis-",
      "miles-"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "La raíz sale del genitivo: milit-is."
    },
    {
     "pregunta": "¿Cuál es el acusativo singular de «rex»?",
     "opciones": [
      "rexem",
-     "regis",
      "regem",
-     "regum"
+     "regum",
+     "regis"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "Acusativo de la 3.ª: -em."
    },
    {
     "pregunta": "¿Qué caso es «militibus»?",
     "opciones": [
      "Dativo o ablativo plural",
-     "Dativo singular",
      "Genitivo plural",
-     "Acusativo plural"
+     "Acusativo plural",
+     "Dativo singular"
     ],
     "correcta": 0,
     "explicacion": "-ibus = dativo y ablativo plural en la 3.ª."
@@ -1888,23 +1934,23 @@
    {
     "pregunta": "Traduce: «Mater fratrem meum vocat».",
     "opciones": [
-     "La madre de mi hermano llama",
      "La madre llama a mi hermano",
+     "Las madres llaman a mi hermano",
      "Mi hermano llama a la madre",
-     "Las madres llaman a mi hermano"
+     "La madre de mi hermano llama"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "fratrem = acusativo; mater = sujeto."
    },
    {
     "pregunta": "¿Cuál es el genitivo plural de «pater»?",
     "opciones": [
-     "patrorum",
      "patrum",
+     "patrorum",
      "patres",
      "patribus"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "3.ª declinación: genitivo plural -um."
    }
   ],
@@ -1928,63 +1974,86 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 21 · Repaso</b>\n\n¡Tres semanas! 🎉 Repasemos los <b>tiempos verbales</b>:\n\n<pre>          Presente   Imperfecto   Futuro\n1.ª       amat       amabat       amabit\n2.ª       monet      monebat      monebit\nsum       est        erat         erit</pre>\n\n🧠 <b>-ba-</b> = pasado (imperfecto) · <b>-bo, -bi, -bu</b> = futuro (en la 1.ª y 2.ª).\n\n<b>Imperativo:</b> <i>ama! amate! · mone! monete!</i>",
-   "📚 <b>Preposiciones</b>\n• Con acusativo: <i>ad, per, post, ante, inter</i>\n• Con ablativo: <i>a/ab, e/ex, de, cum, sine</i>\n• <i>in</i>: con ablativo = «en»; con acusativo = «hacia»\n\n👑 <b>3.ª declinación</b>: el genitivo en <b>-is</b> da la raíz.\n<i>rex, regis → regem, reges, regum, regibus</i>\n\n🧭 <b>Para traducir:</b> primero el verbo, después el sujeto, después el acusativo."
+   "📚 <b>Preposiciones</b>\n• Con acusativo: <i>ad, per, post, ante, inter</i>\n• Con ablativo: <i>a/ab, e/ex, de, cum, sine</i>\n• <i>in</i>: con ablativo = «en»; con acusativo = «hacia»\n\n👑 <b>3.ª declinación</b>: el genitivo en <b>-is</b> da la raíz.\n<i>rex, regis → regem, reges, regum, regibus</i>\n\n🧭 <b>Para traducir:</b> primero el verbo, después el sujeto, después el acusativo.",
+   "📖 <b>Lectura de la semana 3: El regreso de los soldados</b>\n\n<i>Tum rex in oppido magno habitabat. Milites regis saepe pugnabant, nam bellum longum erat. Pater et frater Marci milites erant. Mater Marci semper exspectabat et clamabat: «Ubi estis?» Hodie tamen bellum non est. Milites ex agris ad oppidum ambulant, et mater virum et filium videt. Cras rex milites laudabit.</i>\n\n📝 <b>Ayudas:</b> <i>Marci</i> = de Marco (genitivo de <i>Marcus</i>) · aquí <i>vir</i> significa «marido».\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>En ese entonces el rey vivía en un pueblo grande. Los soldados del rey luchaban a menudo, pues la guerra era larga. El padre y el hermano de Marco eran soldados. La madre de Marco siempre esperaba y gritaba: «¿Dónde están?». Hoy, sin embargo, no hay guerra. Los soldados caminan desde los campos hacia el pueblo, y la madre ve a su marido y a su hijo. Mañana el rey alabará a los soldados.</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
-    "pregunta": "¿Qué tiempo es «laborabunt»?",
+    "pregunta": "📖 ¿Por qué luchaban a menudo los soldados?",
     "opciones": [
-     "Imperfecto: trabajaban",
-     "Futuro: trabajarán",
-     "Presente: trabajan",
-     "Imperativo"
+     "Porque el rey era malo",
+     "Porque la guerra era larga",
+     "Porque Marco lo pedía",
+     "Porque no tenían casa"
     ],
     "correcta": 1,
+    "explicacion": "nam bellum longum erat."
+   },
+   {
+    "pregunta": "📖 ¿Qué hará el rey mañana?",
+    "opciones": [
+     "Ir a la guerra",
+     "Llamar a la madre",
+     "Dejar el pueblo",
+     "Alabar a los soldados"
+    ],
+    "correcta": 3,
+    "explicacion": "Cras rex milites laudabit (futuro)."
+   },
+   {
+    "pregunta": "¿Qué tiempo es «laborabunt»?",
+    "opciones": [
+     "Imperativo",
+     "Presente: trabajan",
+     "Imperfecto: trabajaban",
+     "Futuro: trabajarán"
+    ],
+    "correcta": 3,
     "explicacion": "-bu- = futuro."
    },
    {
     "pregunta": "¿Cuál es el imperativo plural de «videre»?",
     "opciones": [
-     "videte!",
      "vide!",
+     "videre!",
      "videtis",
-     "videre!"
+     "videte!"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "Imperativo plural: vide- + -te."
    },
    {
     "pregunta": "Completa: «Milites ex ___ ambulant» (desde la ciudad pequeña: oppidum).",
     "opciones": [
+     "oppida",
      "oppido",
-     "oppidi",
      "oppidum",
-     "oppida"
+     "oppidi"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "ex + ablativo singular."
    },
    {
     "pregunta": "¿Cuál es el acusativo plural de «pater»?",
     "opciones": [
-     "patres",
      "patros",
      "patribus",
-     "patrum"
+     "patrum",
+     "patres"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "3.ª declinación: acusativo plural -es."
    },
    {
     "pregunta": "Traduce: «Rex militibus dona dabat».",
     "opciones": [
-     "Los soldados daban regalos al rey",
      "El rey daba regalos a los soldados",
+     "Los soldados daban regalos al rey",
      "El rey da regalos al soldado",
      "El rey dará regalos a los soldados"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "dabat = daba; militibus = dativo plural."
    }
   ],
@@ -2042,53 +2111,53 @@
    {
     "pregunta": "¿Cuál es el nominativo plural de «nomen»?",
     "opciones": [
-     "nomines",
+     "nomina",
      "nomini",
-     "nominum",
-     "nomina"
+     "nomines",
+     "nominum"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "Neutro: plural en -a sobre la raíz nomin-."
    },
    {
     "pregunta": "¿De qué declinación es «tempus, temporis»?",
     "opciones": [
-     "Segunda (neutro)",
      "Primera",
      "Segunda (masculino)",
-     "Tercera (neutro)"
+     "Tercera (neutro)",
+     "Segunda (neutro)"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "Genitivo en -is → 3.ª declinación."
    },
    {
     "pregunta": "¿Qué significa «Mens sana in corpore sano»?",
     "opciones": [
-     "El cuerpo es sano",
-     "Cuerpo sin mente",
+     "Mente sana en cuerpo sano",
      "La mente del cuerpo",
-     "Mente sana en cuerpo sano"
+     "El cuerpo es sano",
+     "Cuerpo sin mente"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "corpore = ablativo con in."
    },
    {
     "pregunta": "Completa: «Pueri in ___ natant» (en el río).",
     "opciones": [
-     "fluminem",
      "flumine",
      "flumen",
+     "fluminem",
      "flumina"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "in + ablativo: flumine."
    },
    {
     "pregunta": "¿Cuál es el acusativo singular de «caput»?",
     "opciones": [
+     "capitum",
      "capitem",
      "capita",
-     "capitum",
      "caput"
     ],
     "correcta": 3,
@@ -2145,30 +2214,30 @@
    {
     "pregunta": "¿Cuál es el genitivo plural de «civis»?",
     "opciones": [
-     "civium",
      "civum",
+     "civium",
      "civibus",
      "civiorum"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Temas en -i: genitivo plural -ium."
    },
    {
     "pregunta": "¿Cuál es el nominativo plural de «mare»?",
     "opciones": [
-     "maria",
-     "mara",
      "mares",
-     "marium"
+     "maria",
+     "marium",
+     "mara"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Neutros en -e: plural -ia."
    },
    {
     "pregunta": "¿Qué significa «in mari»?",
     "opciones": [
-     "del mar",
      "hacia el mar",
+     "del mar",
      "en el mar",
      "los mares"
     ],
@@ -2178,23 +2247,23 @@
    {
     "pregunta": "¿Por qué «navis» es tema en -i?",
     "opciones": [
-     "Tiene igual número de sílabas en nom. y gen.",
-     "Porque termina en -s",
      "Porque es femenina",
-     "Porque es un barco"
+     "Porque es un barco",
+     "Porque termina en -s",
+     "Tiene igual número de sílabas en nom. y gen."
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "na-vis / na-vis: igual número de sílabas."
    },
    {
     "pregunta": "Traduce: «Cives naves spectant».",
     "opciones": [
-     "Los ciudadanos miran las naves",
-     "Las naves miran a los ciudadanos",
+     "Los ciudadanos tienen naves",
      "El ciudadano mira la nave",
-     "Los ciudadanos tienen naves"
+     "Los ciudadanos miran las naves",
+     "Las naves miran a los ciudadanos"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "cives y naves son nom./acus. plural; el sentido decide."
    }
   ],
@@ -2248,12 +2317,12 @@
    {
     "pregunta": "¿Cómo se dice «ellos escriben»?",
     "opciones": [
-     "scribant",
      "scribent",
-     "scribint",
-     "scribunt"
+     "scribunt",
+     "scribant",
+     "scribint"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "3.ª conjugación: -unt."
    },
    {
@@ -2261,8 +2330,8 @@
     "opciones": [
      "mittamus",
      "mittimus",
-     "mittumus",
-     "mittemus"
+     "mittemus",
+     "mittumus"
     ],
     "correcta": 1,
     "explicacion": "3.ª conjugación: -imus."
@@ -2282,22 +2351,22 @@
     "pregunta": "Traduce: «Pater pueros ad flumen ducit».",
     "opciones": [
      "Los niños conducen al padre al río",
-     "El padre conducía a los niños",
      "El padre conduce a los niños al río",
+     "El padre conducía a los niños",
      "El niño conduce al padre"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "ducit = conduce (singular); pueros = acusativo."
    },
    {
     "pregunta": "«Dicitis» significa…",
     "opciones": [
-     "ellos dicen",
-     "él dice",
      "decimos",
-     "vosotros decís"
+     "ellos dicen",
+     "vosotros decís",
+     "él dice"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "-itis = vosotros."
    }
   ],
@@ -2351,12 +2420,12 @@
    {
     "pregunta": "¿Cómo se dice «leeremos»?",
     "opciones": [
-     "legamus",
      "legimus",
      "legemus",
-     "legebimus"
+     "legebimus",
+     "legamus"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "Futuro de la 3.ª: -emus."
    },
    {
@@ -2373,23 +2442,23 @@
    {
     "pregunta": "¿Cómo se dice «yo corría»?",
     "opciones": [
+     "curro",
      "curram",
      "currebam",
-     "curro",
      "currabam"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "Imperfecto 3.ª: -eba-."
    },
    {
     "pregunta": "¿Cómo se dice «leeré»?",
     "opciones": [
+     "lego",
      "legebo",
-     "legam",
      "legem",
-     "lego"
+     "legam"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "Futuro 3.ª, 1.ª persona: -am."
    },
    {
@@ -2424,7 +2493,7 @@
   "tipo": "leccion",
   "mensajes": [
    "🌅 <b>Día 26 · La cuarta conjugación (-īre)</b>\n\n<i>audire</i> (oír), <i>venire</i> (venir), <i>dormire</i> (dormir).\n\n<pre>Presente    Imperf.       Futuro\naudio       audiebam      audiam\naudis       audiebas      audies\naudit       audiebat      audiet\naudimus     audiebamus    audiemus\nauditis     audiebatis    audietis\naudiunt     audiebant     audient</pre>\n\n📌 El futuro es como en la 3.ª: <b>-am, -es, -et</b>.",
-   "🔀 <b>Los verbos mixtos en -io</b> (de la 3.ª)\n\n<i>capio, capere</i> (tomar) y <i>facio, facere</i> (hacer) se conjugan como la 3.ª, pero conservan la <b>i</b> en algunas formas:\n\n<pre>capio, capis, capit, capimus, capitis, capiunt\nimperf.: capiebam · futuro: capiam, capies…</pre>\n\n🔎 <i>Venite et audite!</i> → ¡Vengan y escuchen!\n🔎 <i>Pueri in villa dormiunt.</i> → Los niños duermen en la casa de campo.\n🔎 <i>Carpe diem!</i> → ¡Aprovecha el día! (de <i>carpo</i>, 3.ª)\n\n🎉 <b>¡Ya conoces las 4 conjugaciones!</b> <i>amāre · monēre · regĕre · audīre</i>"
+   "🔀 <b>Los verbos mixtos en -io</b> (de la 3.ª)\n\n<i>capio, capere</i> (tomar) y <i>facio, facere</i> (hacer) se conjugan como la 3.ª, pero conservan la <b>i</b> en algunas formas:\n\n<pre>capio, capis, capit, capimus, capitis, capiunt\nimperf.: capiebam · futuro: capiam, capies…</pre>\n\n🔎 <i>Venite et audite!</i> → ¡Vengan y escuchen!\n🔎 <i>Pueri in villā dormiunt.</i> → Los niños duermen en la casa de campo.\n🔎 <i>Carpe diem!</i> → ¡Aprovecha el día! (de <i>carpo</i>, 3.ª)\n\n🎉 <b>¡Ya conoces las 4 conjugaciones!</b> <i>amāre · monēre · regĕre · audīre</i>"
   ],
   "palabras": [
    {
@@ -2454,43 +2523,43 @@
    {
     "pregunta": "¿Cómo se dice «ellos oyen»?",
     "opciones": [
+     "audiunt",
      "audint",
      "audunt",
-     "audiunt",
      "audent"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "4.ª conjugación: -iunt."
    },
    {
     "pregunta": "¿Cómo se dice «vendremos»?",
     "opciones": [
-     "venimus",
      "veniemus",
+     "venimus",
      "venibimus",
      "veniebamus"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Futuro de la 4.ª: -iemus."
    },
    {
     "pregunta": "¿Cuál es el imperativo plural de «venire»?",
     "opciones": [
      "veni!",
+     "veniunt!",
      "venite!",
-     "venitis",
-     "veniunt!"
+     "venitis"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "veni- + -te."
    },
    {
     "pregunta": "«Faciunt» significa…",
     "opciones": [
      "él hace",
-     "ellos harán",
+     "hacían",
      "ellos hacen",
-     "hacían"
+     "ellos harán"
     ],
     "correcta": 2,
     "explicacion": "facio (mixto): faciunt = hacen."
@@ -2498,12 +2567,12 @@
    {
     "pregunta": "¿De qué conjugación es «audire»?",
     "opciones": [
-     "Segunda",
-     "Tercera",
      "Primera",
-     "Cuarta"
+     "Segunda",
+     "Cuarta",
+     "Tercera"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "Infinitivo en -īre → 4.ª."
    }
   ],
@@ -2557,20 +2626,20 @@
    {
     "pregunta": "Elige: «animal ___» (fuerte).",
     "opciones": [
-     "fortis",
      "forte",
+     "fortis",
      "fortem",
      "fortum"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "animal es neutro → forte."
    },
    {
     "pregunta": "Elige: «puellae ___ sunt» (felices).",
     "opciones": [
      "felices",
-     "felix",
      "felicae",
+     "felix",
      "felicia"
     ],
     "correcta": 0,
@@ -2579,34 +2648,34 @@
    {
     "pregunta": "¿Qué significa «Fortes fortuna adiuvat»?",
     "opciones": [
-     "La fortuna ayuda a los valientes",
-     "La fortuna es valiente",
      "Los valientes ayudan a la fortuna",
+     "La fortuna es valiente",
+     "La fortuna ayuda a los valientes",
      "Los fuertes tienen suerte siempre"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "fortes = acusativo plural (complemento); fortuna = sujeto."
    },
    {
     "pregunta": "¿Cuál es el genitivo plural de «omnis»?",
     "opciones": [
      "omnum",
-     "omnis",
      "omnium",
-     "omniorum"
+     "omniorum",
+     "omnis"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "Adjetivos de la 3.ª: -ium."
    },
    {
     "pregunta": "Elige: «rex ___» (enorme).",
     "opciones": [
-     "ingentis",
+     "ingentus",
      "ingentum",
-     "ingens",
-     "ingentus"
+     "ingentis",
+     "ingens"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "Adjetivo de 1 forma: ingens sirve para el masculino."
    }
   ],
@@ -2630,17 +2699,40 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 28 · Repaso</b>\n\n¡Cuatro semanas! Ya conoces las <b>4 conjugaciones</b> en presente, imperfecto y futuro:\n\n<pre>        Pres.     Imperf.     Futuro\n1.ª     amat      amabat      amabit\n2.ª     monet     monebat     monebit\n3.ª     regit     regebat     reget\n4.ª     audit     audiebat    audiet</pre>\n\n🧠 1.ª y 2.ª: futuro con <b>-bo, -bis, -bit</b>.\n3.ª y 4.ª: futuro con <b>-am, -es, -et</b>.",
-   "👑 <b>3.ª declinación</b>\n• Masc./fem.: <i>rex, regis</i> → <i>regem, reges, regum</i>\n• Neutros: <i>corpus, corporis</i> → plural <i>corpora</i>\n• Temas en -i: genitivo plural <b>-ium</b> (<i>civium, marium</i>)\n\n🎨 <b>Adjetivos de la 3.ª:</b> <i>fortis, forte · felix, felicis · acer, acris, acre</i>\n\n¡Vas por la mitad del bloque! 💪"
+   "👑 <b>3.ª declinación</b>\n• Masc./fem.: <i>rex, regis</i> → <i>regem, reges, regum</i>\n• Neutros: <i>corpus, corporis</i> → plural <i>corpora</i>\n• Temas en -i: genitivo plural <b>-ium</b> (<i>civium, marium</i>)\n\n🎨 <b>Adjetivos de la 3.ª:</b> <i>fortis, forte · felix, felicis · acer, acris, acre</i>\n\n¡Vas por la mitad del bloque! 💪",
+   "📖 <b>Lectura de la semana 4: La nave</b>\n\n<i>Multi cives ex urbe ad mare currunt. In mari est navis ingens. Nauta fortis navem regit et cives ad insulam ducit. In nave cives dormiunt, sed nauta numquam dormit. Tum nauta clamat: «Venite et videte! Insulam video!» Omnes cives felices sunt. In insulā cives epistulas scribunt et ad urbem mittunt.</i>\n\n📝 <b>Ayudas:</b> <i>epistula</i> = carta · <i>in nave</i> = en la nave (ablativo).\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>Muchos ciudadanos corren desde la ciudad hacia el mar. En el mar hay una nave enorme. Un marinero valiente dirige la nave y lleva a los ciudadanos a la isla. En la nave los ciudadanos duermen, pero el marinero nunca duerme. Entonces el marinero grita: «¡Vengan y miren! ¡Veo la isla!». Todos los ciudadanos están felices. En la isla los ciudadanos escriben cartas y las envían a la ciudad.</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
+    "pregunta": "📖 ¿Quién dirige la nave?",
+    "opciones": [
+     "El rey",
+     "Un marinero valiente",
+     "Los ciudadanos",
+     "Un soldado"
+    ],
+    "correcta": 1,
+    "explicacion": "Nauta fortis navem regit."
+   },
+   {
+    "pregunta": "📖 ¿Qué hacen los ciudadanos en la isla?",
+    "opciones": [
+     "Construyen una nave",
+     "Luchan",
+     "Duermen",
+     "Escriben cartas y las envían a la ciudad"
+    ],
+    "correcta": 3,
+    "explicacion": "cives epistulas scribunt et ad urbem mittunt."
+   },
+   {
     "pregunta": "¿Qué tiempo es «audiet»?",
     "opciones": [
      "Imperativo",
-     "Imperfecto: oía",
+     "Presente: oye",
      "Futuro: oirá",
-     "Presente: oye"
+     "Imperfecto: oía"
     ],
     "correcta": 2,
     "explicacion": "4.ª conjugación: futuro con -et."
@@ -2648,45 +2740,45 @@
    {
     "pregunta": "¿Qué tiempo es «monet»?",
     "opciones": [
-     "Presente: advierte",
-     "Futuro: advertirá",
      "Imperfecto",
-     "Perfecto"
+     "Perfecto",
+     "Presente: advierte",
+     "Futuro: advertirá"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "2.ª conjugación: -et es presente; el futuro sería monebit."
    },
    {
     "pregunta": "¿Cuál es el plural de «tempus»?",
     "opciones": [
-     "tempora",
      "tempi",
-     "tempus",
-     "tempores"
+     "tempora",
+     "tempores",
+     "tempus"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Neutro de la 3.ª: raíz tempor- + -a."
    },
    {
     "pregunta": "Elige: «cives ___» (valientes).",
     "opciones": [
-     "fortia",
      "fortis",
      "fortes",
-     "fortos"
+     "fortos",
+     "fortia"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "Masculino plural: fortes."
    },
    {
     "pregunta": "Traduce: «Cras omnes in urbem venient».",
     "opciones": [
-     "Mañana todos venían a la ciudad",
-     "Mañana todos vendrán a la ciudad",
+     "Todos vinieron a la ciudad",
      "Hoy todos vienen a la ciudad",
-     "Todos vinieron a la ciudad"
+     "Mañana todos venían a la ciudad",
+     "Mañana todos vendrán a la ciudad"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "venient = futuro de venio."
    }
   ],
@@ -2744,9 +2836,9 @@
    {
     "pregunta": "¿Cómo se dice «conmigo»?",
     "opciones": [
-     "cum ego",
      "egocum",
      "cum mihi",
+     "cum ego",
      "mecum"
     ],
     "correcta": 3,
@@ -2755,45 +2847,45 @@
    {
     "pregunta": "En «Mihi pecuniam das», ¿qué es «mihi»?",
     "opciones": [
-     "Acusativo: me",
      "Dativo: a mí",
-     "Nominativo: yo",
-     "Genitivo: de mí"
+     "Genitivo: de mí",
+     "Acusativo: me",
+     "Nominativo: yo"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "mihi = a mí / para mí (dativo)."
    },
    {
     "pregunta": "Traduce: «Vos videmus».",
     "opciones": [
-     "Nosotros vemos",
+     "Os vemos / Los vemos a ustedes",
      "Vosotros veis",
      "Nos veis",
-     "Os vemos / Los vemos a ustedes"
+     "Nosotros vemos"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "vos = acusativo; videmus = vemos."
    },
    {
     "pregunta": "¿Por qué casi nunca se escribe «ego»?",
     "opciones": [
-     "Porque es plural",
-     "Porque es vulgar",
      "Porque el verbo ya indica la persona",
-     "Porque no existe"
+     "Porque es plural",
+     "Porque no existe",
+     "Porque es vulgar"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Se usa solo para dar énfasis."
    },
    {
     "pregunta": "¿Cómo se dice «a vosotros» (dativo)?",
     "opciones": [
-     "vestri",
-     "nobis",
      "vobis",
-     "vos"
+     "vos",
+     "nobis",
+     "vestri"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Dativo de vos: vobis."
    }
   ],
@@ -2847,56 +2939,56 @@
    {
     "pregunta": "Elige: «patria ___» (nuestra).",
     "opciones": [
+     "nostri",
      "noster",
      "nostra",
-     "nostri",
      "nostrum"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "patria es femenino → nostra."
    },
    {
     "pregunta": "¿Cómo se dice «¡hijo mío!»?",
     "opciones": [
      "mee fili!",
+     "meus filius!",
      "mi fili!",
-     "meum filium!",
-     "meus filius!"
+     "meum filium!"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "Vocativo de meus: mi; de filius: fili."
    },
    {
     "pregunta": "En «Puer se laudat», ¿qué significa «se»?",
     "opciones": [
-     "le",
      "nosotros",
-     "a él (a otro)",
-     "a sí mismo"
+     "le",
+     "a sí mismo",
+     "a él (a otro)"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "se es reflexivo: se refiere al sujeto."
    },
    {
     "pregunta": "Elige: «libros ___ lego» (tus libros).",
     "opciones": [
-     "tuis",
-     "tua",
      "tuus",
-     "tuos"
+     "tuis",
+     "tuos",
+     "tua"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "libros: acusativo masculino plural → tuos."
    },
    {
     "pregunta": "Traduce: «Regina filiam suam vocat».",
     "opciones": [
-     "La reina llama a su (propia) hija",
-     "Las reinas llaman a sus hijas",
      "La reina llama a la hija de otra",
+     "Las reinas llaman a sus hijas",
+     "La reina llama a su (propia) hija",
      "La hija llama a la reina"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "suam = de la reina (sujeto)."
    }
   ],
@@ -2950,56 +3042,56 @@
    {
     "pregunta": "¿De qué declinación es «manus, manūs»?",
     "opciones": [
+     "Segunda",
      "Cuarta",
      "Primera",
-     "Segunda",
      "Tercera"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Genitivo en -ūs → 4.ª declinación."
    },
    {
     "pregunta": "¿Qué significa SPQR?",
     "opciones": [
-     "El Senado y el pueblo romano",
-     "La patria de los romanos",
+     "Solo para quien recuerda",
      "Soldados por Roma",
-     "Solo para quien recuerda"
+     "La patria de los romanos",
+     "El Senado y el pueblo romano"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "Senatus PopulusQue Romanus (-que = y)."
    },
    {
     "pregunta": "¿Cuál es el genitivo plural de «exercitus»?",
     "opciones": [
+     "exercitum",
      "exercituum",
-     "exercitorum",
      "exercitibus",
-     "exercitum"
+     "exercitorum"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "4.ª declinación: genitivo plural -uum."
    },
    {
     "pregunta": "Traduce: «Domi manemus».",
     "opciones": [
+     "La casa permanece",
      "Estamos en el campo",
      "Vamos a casa",
-     "Nos quedamos en casa",
-     "La casa permanece"
+     "Nos quedamos en casa"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "domi = en casa (locativo)."
    },
    {
     "pregunta": "Elige: «Puer librum ___ capit» (con la mano).",
     "opciones": [
-     "manum",
      "manus",
-     "manu",
-     "manui"
+     "manui",
+     "manum",
+     "manu"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "Ablativo de instrumento: manu."
    }
   ],
@@ -3053,56 +3145,56 @@
    {
     "pregunta": "¿Cuál es el genitivo singular de «res»?",
     "opciones": [
-     "resi",
-     "rerum",
      "rei",
-     "ris"
+     "resi",
+     "ris",
+     "rerum"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "5.ª declinación: genitivo -ei."
    },
    {
     "pregunta": "¿De dónde viene la palabra «república»?",
     "opciones": [
-     "De «rex publicus»: el rey público",
-     "Del griego",
      "De «res publica»: la cosa pública",
-     "De «rei publicae»: de las cosas"
+     "De «rei publicae»: de las cosas",
+     "Del griego",
+     "De «rex publicus»: el rey público"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "res publica = el asunto de todos, el Estado."
    },
    {
     "pregunta": "¿Qué significa «Carpe diem»?",
     "opciones": [
-     "Cada día",
-     "El día huye",
+     "Día de fiesta",
      "Aprovecha el día",
-     "Día de fiesta"
+     "Cada día",
+     "El día huye"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "diem = acusativo de dies."
    },
    {
     "pregunta": "Ordena las declinaciones por su genitivo: ¿cuál es el de la 4.ª?",
     "opciones": [
+     "-ae",
      "-ei",
      "-ūs",
-     "-ae",
      "-is"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "1.ª -ae, 2.ª -i, 3.ª -is, 4.ª -ūs, 5.ª -ei."
    },
    {
     "pregunta": "Elige: «multis ___» (en muchos días, ablativo).",
     "opciones": [
-     "dierum",
      "dies",
-     "die",
-     "diebus"
+     "diebus",
+     "dierum",
+     "die"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "Ablativo plural de la 5.ª: -ebus."
    }
   ],
@@ -3156,43 +3248,43 @@
    {
     "pregunta": "¿Cómo se dice «salvaron»?",
     "opciones": [
-     "servabunt",
      "servaverunt",
-     "servant",
-     "servabant"
+     "servabant",
+     "servabunt",
+     "servant"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Perfecto: servav- + -erunt."
    },
    {
     "pregunta": "¿Cómo se dice «fuiste»?",
     "opciones": [
-     "fuit",
+     "fuisti",
      "eris",
      "eras",
-     "fuisti"
+     "fuit"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "Perfecto de sum: fui, fuisti, fuit…"
    },
    {
     "pregunta": "¿De qué parte principal sale el perfecto?",
     "opciones": [
-     "De la 1.ª (amo)",
-     "De la 4.ª (amatum)",
      "De la 2.ª (amare)",
-     "De la 3.ª (amavi)"
+     "De la 4.ª (amatum)",
+     "De la 3.ª (amavi)",
+     "De la 1.ª (amo)"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "amavi → raíz amav-."
    },
    {
     "pregunta": "«Paravimus» significa…",
     "opciones": [
      "preparamos (ya lo hicimos)",
-     "preparábamos",
      "prepararemos",
-     "preparad"
+     "preparad",
+     "preparábamos"
     ],
     "correcta": 0,
     "explicacion": "-imus en perfecto = nosotros (pasado terminado)."
@@ -3200,12 +3292,12 @@
    {
     "pregunta": "¿Cuál expresa una acción terminada?",
     "opciones": [
-     "liberavit",
      "liberat",
      "liberabit",
-     "liberabat"
+     "liberabat",
+     "liberavit"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "liberavit = liberó (perfecto)."
    }
   ],
@@ -3270,45 +3362,45 @@
    {
     "pregunta": "¿Cuál es el perfecto de «facio»?",
     "opciones": [
+     "facivi",
      "fecivi",
      "faci",
-     "feci",
-     "facivi"
+     "feci"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "facio, facere, feci, factum."
    },
    {
     "pregunta": "¿Cómo se dice «escribieron»?",
     "opciones": [
-     "scribent",
-     "scripserunt",
      "scribebant",
-     "scripsunt"
+     "scribent",
+     "scripsunt",
+     "scripserunt"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "scripsi → scrips- + -erunt."
    },
    {
     "pregunta": "Traduce: «Pater mihi librum dedit».",
     "opciones": [
-     "Mi padre me dio un libro",
-     "Mi padre me da un libro",
      "Le di un libro a mi padre",
-     "Mi padre me dará un libro"
+     "Mi padre me dará un libro",
+     "Mi padre me dio un libro",
+     "Mi padre me da un libro"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "dedit = dio (perfecto de do)."
    },
    {
     "pregunta": "¿Qué quiere decir «Alea iacta est»?",
     "opciones": [
-     "La suerte está echada",
      "La guerra terminó",
-     "El dado es falso",
-     "Ya es tarde"
+     "La suerte está echada",
+     "Ya es tarde",
+     "El dado es falso"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Lo dijo César al cruzar el Rubicón."
    }
   ],
@@ -3332,27 +3424,50 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 35 · Repaso</b>\n\n<b>Las 5 declinaciones por su genitivo:</b>\n<pre>1.ª  rosa, rosae\n2.ª  dominus, domini / bellum, belli\n3.ª  rex, regis / corpus, corporis\n4.ª  manus, manūs\n5.ª  res, rei</pre>\n\n<b>Pronombres:</b> <i>ego, mihi, me · tu, tibi, te · nos, nobis · vos, vobis</i>\n<b>Posesivos:</b> <i>meus, tuus, noster, vester, suus</i>",
-   "⏳ <b>El perfecto</b>\nRaíz de la 3.ª parte principal + <b>-i, -isti, -it, -imus, -istis, -erunt</b>\n<i>amavi, monui, rexi, audivi · fui</i>\n\n🧠 <b>Imperfecto vs. perfecto</b>\n<i>Scribebam</i> = escribía (en curso)\n<i>Scripsi</i> = escribí (terminado)\n\n¡Ánimo, que ya sabes muchísimo! 💪"
+   "⏳ <b>El perfecto</b>\nRaíz de la 3.ª parte principal + <b>-i, -isti, -it, -imus, -istis, -erunt</b>\n<i>amavi, monui, rexi, audivi · fui</i>\n\n🧠 <b>Imperfecto vs. perfecto</b>\n<i>Scribebam</i> = escribía (en curso)\n<i>Scripsi</i> = escribí (terminado)\n\n¡Ánimo, que ya sabes muchísimo! 💪",
+   "📖 <b>Lectura de la semana 5: La noticia de la victoria</b>\n\n<i>Exercitus Romanus multos dies pugnavit et urbem liberavit. Tum nuntius Romam venit et senatui victoriam nuntiavit: «Milites nostri rem publicam servaverunt!» Senatus nuntium laudavit. Mater nuntii domi erat; filium vidit, manum filii cepit et dixit: «Te semper exspectavi, fili mi!»</i>\n\n📝 <b>Ayudas:</b> <i>Romam</i> = a Roma · <i>senatui</i> = al senado (dativo, 4.ª declinación) · <i>victoria</i> = victoria.\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>El ejército romano luchó muchos días y liberó la ciudad. Entonces un mensajero vino a Roma y le anunció la victoria al senado: «¡Nuestros soldados salvaron la república!». El senado alabó al mensajero. La madre del mensajero estaba en casa; vio a su hijo, le tomó la mano y dijo: «¡Siempre te esperé, hijo mío!».</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
+    "pregunta": "📖 ¿Qué le anunció el mensajero al senado?",
+    "opciones": [
+     "Que venía su madre",
+     "La muerte del rey",
+     "Una derrota",
+     "La victoria"
+    ],
+    "correcta": 3,
+    "explicacion": "senatui victoriam nuntiavit."
+   },
+   {
+    "pregunta": "📖 ¿Qué tiempo verbal predomina en esta lectura?",
+    "opciones": [
+     "Futuro",
+     "Presente",
+     "Imperfecto",
+     "Perfecto (pugnavit, liberavit, venit…)"
+    ],
+    "correcta": 3,
+    "explicacion": "Es la lección de la semana: el pretérito perfecto."
+   },
+   {
     "pregunta": "¿De qué declinación es «spes, spei»?",
     "opciones": [
-     "Cuarta",
+     "Tercera",
      "Primera",
-     "Quinta",
-     "Tercera"
+     "Cuarta",
+     "Quinta"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "Genitivo -ei → 5.ª."
    },
    {
     "pregunta": "¿Cómo se dice «contigo»?",
     "opciones": [
      "tecum",
-     "cum tu",
      "tuum",
+     "cum tu",
      "cum tibi"
     ],
     "correcta": 0,
@@ -3361,34 +3476,34 @@
    {
     "pregunta": "Elige: «Filius patrem ___ amat» (a su propio padre).",
     "opciones": [
-     "suus",
      "sui",
      "eius",
-     "suum"
+     "suum",
+     "suus"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "suus concuerda con patrem (acusativo masculino)."
    },
    {
     "pregunta": "¿Cuál es el perfecto de «video»?",
     "opciones": [
-     "visi",
      "vidi",
+     "videbam",
      "videvi",
-     "videbam"
+     "visi"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "video, videre, vidi, visum."
    },
    {
     "pregunta": "Traduce: «Exercitus noster urbem cepit».",
     "opciones": [
-     "La ciudad tomó a nuestro ejército",
      "Nuestro ejército tomará la ciudad",
+     "Nuestro ejército tomó la ciudad",
      "Nuestro ejército toma la ciudad",
-     "Nuestro ejército tomó la ciudad"
+     "La ciudad tomó a nuestro ejército"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "cepit = tomó (perfecto de capio)."
    }
   ],
@@ -3416,7 +3531,7 @@
   "tipo": "leccion",
   "mensajes": [
    "🌅 <b>Día 36 · Los dos últimos tiempos del indicativo</b>\n\nAmbos salen de la raíz del perfecto (<i>amav-</i>):\n\n<b>Pluscuamperfecto</b> = «había amado» → raíz + <i>eram</i>:\n<pre>amaveram, amaveras, amaverat,\namaveramus, amaveratis, amaverant</pre>\n\n<b>Futuro perfecto</b> = «habré amado» → raíz + <i>ero</i>:\n<pre>amavero, amaveris, amaverit,\namaverimus, amaveritis, amaverint</pre>\n\n🧠 ¡Es el perfecto + el imperfecto o el futuro de <i>sum</i>!",
-   "🔎 <b>Ejemplos</b>\n\n• <i>Postquam venerat, dormivit.</i> → Después de que había llegado, durmió.\n• <i>Si hoc feceris, laetus ero.</i> → Si haces esto (lit. «habrás hecho»), estaré contento.\n• <i>Milites urbem iam ceperant.</i> → Los soldados ya habían tomado la ciudad.\n\n🇨🇱 <b>Andrés Bello</b> les puso nombres muy lógicos:\n• pluscuamperfecto = <b>ante-pretérito</b> (anterior a otro pasado)\n• futuro perfecto = <b>ante-futuro</b> (anterior a otro futuro)\n\n🎉 <b>¡Ya conoces los 6 tiempos del indicativo!</b>"
+   "🔎 <b>Ejemplos</b>\n\n• <i>Milites, qui urbem ceperant, laeti erant.</i> → Los soldados, que habían tomado la ciudad, estaban contentos.\n• <i>Si hoc feceris, laetus ero.</i> → Si haces esto (lit. «habrás hecho»), estaré contento.\n• <i>Milites urbem iam ceperant.</i> → Los soldados ya habían tomado la ciudad.\n\n🇨🇱 <b>Andrés Bello</b> les puso nombres muy lógicos:\n• pluscuamperfecto = <b>ante-pretérito</b> (anterior a otro pasado)\n• futuro perfecto = <b>ante-futuro</b> (anterior a otro futuro)\n\n🎉 <b>¡Ya conoces los 6 tiempos del indicativo!</b>"
   ],
   "palabras": [
    {
@@ -3447,55 +3562,55 @@
     "pregunta": "¿Qué significa «amaverant»?",
     "opciones": [
      "habrán amado",
-     "amaron",
      "amaban",
-     "habían amado"
+     "habían amado",
+     "amaron"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "raíz amav- + -erant = pluscuamperfecto."
    },
    {
     "pregunta": "¿Cómo se dice «habré visto»?",
     "opciones": [
-     "vidi",
      "videbo",
      "videro",
+     "vidi",
      "videram"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "vid- + -ero = futuro perfecto."
    },
    {
     "pregunta": "¿Cómo llamaba Bello al pluscuamperfecto?",
     "opciones": [
-     "Pos-pretérito",
      "Ante-pretérito",
+     "Co-pretérito",
      "Ante-futuro",
-     "Co-pretérito"
+     "Pos-pretérito"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Expresa algo anterior a otro hecho pasado."
    },
    {
     "pregunta": "Traduce: «Milites urbem ceperant».",
     "opciones": [
+     "Los soldados habían tomado la ciudad",
      "Los soldados habrán tomado la ciudad",
      "Los soldados toman la ciudad",
-     "Los soldados tomarán la ciudad",
-     "Los soldados habían tomado la ciudad"
+     "Los soldados tomarán la ciudad"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "ceperant = pluscuamperfecto de capio."
    },
    {
     "pregunta": "¿Cuántos tiempos tiene el indicativo latino?",
     "opciones": [
      "Cuatro",
-     "Tres",
      "Ocho",
-     "Seis"
+     "Seis",
+     "Tres"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "Presente, imperfecto, futuro, perfecto, pluscuamperfecto y futuro perfecto."
    }
   ],
@@ -3505,8 +3620,8 @@
     "Antiguamente Roma había sido pequeña."
    ],
    [
-    "Postquam epistulam legerat, statim scripsit.",
-    "Después de que había leído la carta, escribió de inmediato."
+    "Epistulam iam legeram, cum tu venisti.",
+    "Ya había leído la carta cuando tú llegaste."
    ],
    [
     "Cuando hayas venido (lit. «habrás venido»), lo veremos.",
@@ -3549,56 +3664,56 @@
    {
     "pregunta": "¿Cómo se dice «la veo»?",
     "opciones": [
-     "Eum video",
-     "Eius video",
      "Ea video",
-     "Eam video"
+     "Eam video",
+     "Eius video",
+     "Eum video"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "Acusativo femenino: eam."
    },
    {
     "pregunta": "¿Qué significa «eius»?",
     "opciones": [
-     "de él / de ella (su)",
      "este",
-     "a él",
-     "ellos"
+     "de él / de ella (su)",
+     "ellos",
+     "a él"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Genitivo singular de is, ea, id."
    },
    {
     "pregunta": "«Marcus amicum eius videt» significa…",
     "opciones": [
-     "El amigo ve a Marco",
-     "Marco ve a su propio amigo",
      "Marco ve al amigo de él (de otro)",
-     "Marco es visto por su amigo"
+     "Marco es visto por su amigo",
+     "El amigo ve a Marco",
+     "Marco ve a su propio amigo"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "eius = de otra persona; suum sería de Marco."
    },
    {
     "pregunta": "¿Cómo se dice «les doy» (a ellos)?",
     "opciones": [
-     "Eis do",
      "Ei do",
-     "Eos do",
-     "Eorum do"
+     "Eorum do",
+     "Eis do",
+     "Eos do"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "Dativo plural: eis."
    },
    {
     "pregunta": "Elige: «Deae templum aedificant. ___ amant» (la aman).",
     "opciones": [
      "Eas",
-     "Eam",
      "Eum",
+     "Eam",
      "Id"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "La diosa es femenino singular → eam."
    }
   ],
@@ -3621,7 +3736,7 @@
   "titulo": "Demostrativos: hic, ille, ipse",
   "tipo": "leccion",
   "mensajes": [
-   "🌅 <b>Día 38 · Este, aquel, mismo</b>\n\n• <i>hic, haec, hoc</i> → este (cerca de mí)\n• <i>ille, illa, illud</i> → aquel (lejos)\n• <i>ipse, ipsa, ipsum</i> → él mismo\n\n<pre>        hic     haec    hoc   |  ille    illa    illud\nGen.    huius   huius   huius |  illius  illius  illius\nDat.    huic    huic    huic  |  illi    illi    illi\nAcus.   hunc    hanc    hoc   |  illum   illam   illud\nAbl.    hoc     hac     hoc   |  illo    illā    illo</pre>\n\nPlural de <i>hic</i>: <i>hi, hae, haec</i>. Plural de <i>ille</i>: <i>illi, illae, illa</i>, que se declinan como <i>boni, bonae, bona</i>.",
+   "🌅 <b>Día 38 · Este, aquel, mismo</b>\n\n• <i>hic, haec, hoc</i> → este (cerca de mí)\n• <i>ille, illa, illud</i> → aquel (lejos)\n• <i>ipse, ipsa, ipsum</i> → él mismo\n\n<pre>        hic     haec    hoc   |  ille    illa    illud\nGen.    huius   huius   huius |  illius  illius  illius\nDat.    huic    huic    huic  |  illi    illi    illi\nAcus.   hunc    hanc    hoc   |  illum   illam   illud\nAbl.    hoc     hāc     hoc   |  illo    illā    illo</pre>\n\nPlural de <i>hic</i>: <i>hi, hae, haec</i>. Plural de <i>ille</i>: <i>illi, illae, illa</i>, que se declinan como <i>boni, bonae, bona</i>.",
    "🔎 <b>Ejemplos</b>\n\n• <i>hic liber</i> → este libro · <i>ille liber</i> → aquel libro\n• <i>Hic annus felix erit.</i> → Este año será feliz.\n• <i>Rex ipse venit.</i> → El rey mismo vino (vino el rey en persona).\n\n🌍 <b>¡De <i>ille</i> vienen los artículos del español!</b>\n<i>ille</i> → el · <i>illa</i> → la · <i>illos</i> → los · <i>illas</i> → las\nEl latín no tenía artículos, pero en el latín hablado <i>ille</i> se fue gastando hasta volverse «el».\n\n🎓 <i>Hic et nunc</i> → aquí y ahora."
   ],
   "palabras": [
@@ -3652,23 +3767,23 @@
    {
     "pregunta": "¿De qué palabra latina viene el artículo «el»?",
     "opciones": [
-     "hic",
-     "ipse",
      "ille",
-     "is"
+     "hic",
+     "is",
+     "ipse"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "ille → el, illa → la."
    },
    {
     "pregunta": "Elige: «___ puella» (esta niña).",
     "opciones": [
-     "hanc",
      "haec",
-     "hoc",
-     "hic"
+     "hic",
+     "hanc",
+     "hoc"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Femenino nominativo: haec."
    },
    {
@@ -3685,23 +3800,23 @@
    {
     "pregunta": "¿Qué significa «Rex ipse venit»?",
     "opciones": [
+     "Vino este rey",
      "Vino el rey en persona",
-     "Aquel rey vino",
      "El rey vino solo",
-     "Vino este rey"
+     "Aquel rey vino"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "ipse = él mismo."
    },
    {
     "pregunta": "¿Cuál es el genitivo de «hic»?",
     "opciones": [
-     "hius",
-     "huic",
      "huius",
-     "hici"
+     "hici",
+     "hius",
+     "huic"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "huius (para los tres géneros)."
    }
   ],
@@ -3766,45 +3881,45 @@
    {
     "pregunta": "Elige: «Liber ___ lego» (el libro que leo).",
     "opciones": [
+     "qui",
      "cuius",
-     "quem",
      "quod",
-     "qui"
+     "quem"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "liber es masculino; función complemento directo → quem."
    },
    {
     "pregunta": "¿Qué significa «cuius»?",
     "opciones": [
-     "cuyo / del cual",
      "que",
+     "a quien",
      "con el cual",
-     "a quien"
+     "cuyo / del cual"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "Genitivo del relativo."
    },
    {
     "pregunta": "Elige: «Donum ___ dedisti» (el regalo que diste).",
     "opciones": [
-     "quam",
-     "qui",
      "quod",
+     "qui",
+     "quam",
      "quem"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "donum es neutro; acusativo neutro → quod."
    },
    {
     "pregunta": "Traduce: «Rex, cui milites parent…»",
     "opciones": [
-     "Los soldados del rey…",
      "El rey que obedece a los soldados…",
      "El rey, al que obedecen los soldados…",
-     "El rey cuyos soldados…"
+     "El rey cuyos soldados…",
+     "Los soldados del rey…"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "cui = dativo: al que, a quien."
    }
   ],
@@ -3858,23 +3973,23 @@
    {
     "pregunta": "¿Qué respuesta espera «Nonne me amas?»",
     "opciones": [
-     "Sí",
-     "No",
      "Ninguna en especial",
-     "Una explicación"
+     "Sí",
+     "Una explicación",
+     "No"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "nonne espera una respuesta afirmativa."
    },
    {
     "pregunta": "¿Qué respuesta espera «Num me amas?»",
     "opciones": [
-     "No",
+     "Ninguna en especial",
      "Sí",
-     "Un número",
-     "Ninguna en especial"
+     "No",
+     "Un número"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "num espera una respuesta negativa."
    },
    {
@@ -3891,21 +4006,21 @@
    {
     "pregunta": "¿Cómo se dice «¿A quién ves?»",
     "opciones": [
-     "Quis vides?",
-     "Quem vides?",
+     "Quid vides?",
      "Cui vides?",
-     "Quid vides?"
+     "Quis vides?",
+     "Quem vides?"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "Complemento directo de persona → quem."
    },
    {
     "pregunta": "Elige la pregunta neutra: «¿Lees?»",
     "opciones": [
      "Legisne?",
-     "Nonne legis?",
+     "Quid legis?",
      "Num legis?",
-     "Quid legis?"
+     "Nonne legis?"
     ],
     "correcta": 0,
     "explicacion": "-ne pegado al verbo: pregunta neutra."
@@ -3961,56 +4076,56 @@
    {
     "pregunta": "¿Cuál de estos números se declina?",
     "opciones": [
-     "septem",
      "tres",
+     "septem",
      "decem",
      "quattuor"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Solo 1, 2 y 3 (y los cientos, más adelante) se declinan."
    },
    {
     "pregunta": "Elige: «___ puellae» (dos niñas).",
     "opciones": [
-     "duo",
      "duas",
-     "duos",
-     "duae"
+     "duo",
+     "duae",
+     "duos"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "Femenino nominativo: duae."
    },
    {
     "pregunta": "¿Por qué diciembre viene de «decem» (diez)?",
     "opciones": [
-     "Porque era el mes de los 10 dioses",
-     "Porque tenía 10 días",
      "Por error de traducción",
-     "El año romano empezaba en marzo"
+     "El año romano empezaba en marzo",
+     "Porque tenía 10 días",
+     "Porque era el mes de los 10 dioses"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "Contando desde marzo, diciembre es el décimo mes."
    },
    {
     "pregunta": "¿Cómo se dice «mil soldados»?",
     "opciones": [
-     "mille milites",
      "centum milites",
+     "milia milites",
      "decem milites",
-     "milia milites"
+     "mille milites"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "mille (singular) no se declina como adjetivo."
    },
    {
     "pregunta": "¿Cuánto es «quinque et quattuor»?",
     "opciones": [
+     "septem (7)",
      "octo (8)",
      "novem (9)",
-     "decem (10)",
-     "septem (7)"
+     "decem (10)"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "5 + 4 = 9 = novem."
    }
   ],
@@ -4034,63 +4149,86 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 42 · Repaso</b>\n\n⏳ <b>Los 6 tiempos del indicativo</b> (con <i>amo</i>):\n<pre>Presente          amat        ama\nImperfecto        amabat      amaba\nFuturo            amabit      amará\nPerfecto          amavit      amó\nPluscuamperf.     amaverat    había amado\nFuturo perf.      amaverit    habrá amado</pre>",
-   "👉 <b>Pronombres</b>\n• <i>is, ea, id</i> → él, ella (<i>eius</i> = su, de otro)\n• <i>hic</i> (este) · <i>ille</i> (aquel → «el») · <i>ipse</i> (mismo)\n• <i>qui, quae, quod</i> → que, el cual (<i>cuius</i> = cuyo)\n• <i>quis? quid?</i> → ¿quién? ¿qué?\n\n❓ <b>Preguntas:</b> <i>-ne</i> (neutra) · <i>nonne</i> (espera «sí») · <i>num</i> (espera «no»)\n\n🔢 <i>unus, duo, tres, quattuor, quinque, sex, septem, octo, novem, decem</i>"
+   "👉 <b>Pronombres</b>\n• <i>is, ea, id</i> → él, ella (<i>eius</i> = su, de otro)\n• <i>hic</i> (este) · <i>ille</i> (aquel → «el») · <i>ipse</i> (mismo)\n• <i>qui, quae, quod</i> → que, el cual (<i>cuius</i> = cuyo)\n• <i>quis? quid?</i> → ¿quién? ¿qué?\n\n❓ <b>Preguntas:</b> <i>-ne</i> (neutra) · <i>nonne</i> (espera «sí») · <i>num</i> (espera «no»)\n\n🔢 <i>unus, duo, tres, quattuor, quinque, sex, septem, octo, novem, decem</i>",
+   "📖 <b>Lectura de la semana 6: Los regalos del templo</b>\n\n<i>Olim in hoc loco erat templum pulchrum, quod cives deae paraverant. In templo erant decem dona. Sed unus vir malus dona ceperat. Cives dona quaerebant: «Quis dona cepit? Ubi sunt?» Deinde puer parvus, qui omnia viderat, clamavit: «Ille vir dona cepit!» Cives eum statim ceperunt et dona in templo iterum posuerunt.</i>\n\n📝 <b>Ayudas:</b> <i>omnia</i> = todas las cosas, todo · <i>iterum</i> = de nuevo.\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>Antiguamente en este lugar había un templo hermoso, que los ciudadanos le habían preparado a la diosa. En el templo había diez regalos. Pero un hombre malo había tomado los regalos. Los ciudadanos buscaban los regalos: «¿Quién tomó los regalos? ¿Dónde están?». Luego un niño pequeño, que lo había visto todo, gritó: «¡Aquel hombre tomó los regalos!». Los ciudadanos lo atraparon de inmediato y pusieron de nuevo los regalos en el templo.</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
+    "pregunta": "📖 ¿Cuántos regalos había en el templo?",
+    "opciones": [
+     "Tres",
+     "Cien",
+     "Diez",
+     "Uno"
+    ],
+    "correcta": 2,
+    "explicacion": "In templo erant decem dona."
+   },
+   {
+    "pregunta": "📖 ¿Qué tiempo es «ceperat» en la lectura?",
+    "opciones": [
+     "Pluscuamperfecto: había tomado",
+     "Imperfecto: tomaba",
+     "Futuro: tomará",
+     "Perfecto: tomó"
+    ],
+    "correcta": 0,
+    "explicacion": "cep- + -erat = pluscuamperfecto."
+   },
+   {
     "pregunta": "¿Qué tiempo es «dixerat»?",
     "opciones": [
-     "Futuro perfecto",
+     "Perfecto: dijo",
      "Pluscuamperfecto: había dicho",
      "Imperfecto",
-     "Perfecto: dijo"
+     "Futuro perfecto"
     ],
     "correcta": 1,
     "explicacion": "dix- + -erat = pluscuamperfecto."
    },
    {
-    "pregunta": "Elige: «Puer ___ librum legit» (el niño, cuyo libro…). ¿Cómo se dice «cuyo»?",
+    "pregunta": "¿Cómo se dice «cuyo» en latín?",
     "opciones": [
-     "quem",
+     "quod",
      "cui",
-     "cuius",
-     "quod"
+     "quem",
+     "cuius"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "cuius = genitivo del relativo."
    },
    {
     "pregunta": "Elige: «___ femina» (aquella mujer).",
     "opciones": [
-     "illa",
-     "ille",
      "illud",
-     "illam"
+     "illam",
+     "ille",
+     "illa"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "Femenino nominativo: illa."
    },
    {
     "pregunta": "¿Cómo se dice «¿Qué ves?»",
     "opciones": [
+     "Quid vides?",
      "Cur vides?",
      "Quem vides?",
-     "Quis vides?",
-     "Quid vides?"
+     "Quis vides?"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "quid = ¿qué?"
    },
    {
     "pregunta": "¿Cuánto es «septem»?",
     "opciones": [
-     "7",
      "70",
+     "7",
      "8",
      "6"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "septem = siete (septiembre)."
    }
   ],
@@ -4118,7 +4256,7 @@
   "tipo": "leccion",
   "mensajes": [
    "🌅 <b>Día 43 · Primero, segundo, tercero…</b>\n\nLos ordinales son adjetivos como <i>bonus, -a, -um</i>:\n<pre>1.º primus        6.º sextus\n2.º secundus      7.º septimus\n3.º tertius       8.º octavus\n4.º quartus       9.º nonus\n5.º quintus      10.º decimus</pre>\n\n🕐 Los romanos contaban las horas desde el amanecer: <i>hora prima</i> (la 1.ª hora ≈ 7 AM), <i>hora sexta</i> (≈ mediodía). ¡De aquí viene la palabra <b>siesta</b>!",
-   "📅 <b>El calendario</b>\nCada mes tenía tres días especiales:\n• <i>Kalendae</i> → el día 1 (de aquí viene «calendario»)\n• <i>Nonae</i> → el 5 o el 7\n• <i>Idus</i> → el 13 o el 15\n\n⚔️ <i>Idus Martiae</i> → los Idus de marzo (15 de marzo del 44 a. C.), el día en que asesinaron a Julio César.\n\n🔎 <i>Primus inter pares.</i> → El primero entre iguales.\n🔎 <i>Hora tertia venit.</i> → Vino a la hora tercera. (ablativo de tiempo: «en, a»)"
+   "📅 <b>El calendario</b>\nCada mes tenía tres días especiales:\n• <i>Kalendae</i> → el día 1 (de aquí viene «calendario»)\n• <i>Nonae</i> → el 5 o el 7\n• <i>Idus</i> → el 13 o el 15\n\n⚔️ <i>Idus Martiae</i> → los Idus de marzo (15 de marzo del 44 a. C.), el día en que asesinaron a Julio César.\n\n🔎 <i>Primus inter pares.</i> → El primero entre iguales.\n🔎 <i>Horā tertiā venit.</i> → Vino a la hora tercera. (ablativo de tiempo: «en, a»)"
   ],
   "palabras": [
    {
@@ -4148,21 +4286,21 @@
    {
     "pregunta": "¿De dónde viene la palabra «siesta»?",
     "opciones": [
-     "De «hora sexta» (mediodía)",
-     "De «sistere» (detenerse)",
+     "De «sex» (seis siestas)",
      "Del árabe",
-     "De «sex» (seis siestas)"
+     "De «sistere» (detenerse)",
+     "De «hora sexta» (mediodía)"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "La sexta hora romana era el mediodía."
    },
    {
     "pregunta": "¿Qué día del mes eran las «Kalendae»?",
     "opciones": [
+     "El último día",
      "El día 7",
-     "El día 15",
      "El día 1",
-     "El último día"
+     "El día 15"
     ],
     "correcta": 2,
     "explicacion": "De Kalendae viene «calendario»."
@@ -4171,39 +4309,39 @@
     "pregunta": "¿Qué pasó en los Idus de marzo del 44 a. C.?",
     "opciones": [
      "Nació Augusto",
-     "Asesinaron a Julio César",
+     "Cayó el Imperio",
      "Se fundó Roma",
-     "Cayó el Imperio"
+     "Asesinaron a Julio César"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "15 de marzo del 44 a. C."
    },
    {
     "pregunta": "Elige: «___ puella» (la primera niña).",
     "opciones": [
-     "primum",
-     "primus",
+     "prima",
      "primam",
-     "prima"
+     "primus",
+     "primum"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "Femenino: prima."
    },
    {
     "pregunta": "¿Qué significa «mille passus»?",
     "opciones": [
-     "cien pasos",
-     "mil pies",
      "una milla (mil pasos)",
+     "mil pies",
+     "cien pasos",
      "un kilómetro"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "La milla romana = mil pasos dobles."
    }
   ],
   "practica": [
    [
-    "Prima hora veniam.",
+    "Primā horā veniam.",
     "Vendré a la primera hora."
    ],
    [
@@ -4251,53 +4389,53 @@
    {
     "pregunta": "¿Cuál es el comparativo de «clarus»?",
     "opciones": [
-     "clarissimus",
-     "magis clarus",
      "clarior, clarius",
-     "clarus quam"
+     "clarissimus",
+     "clarus quam",
+     "magis clarus"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "raíz clar- + -ior / -ius."
    },
    {
     "pregunta": "¿Qué significa «Citius, altius, fortius»?",
     "opciones": [
+     "Rápido, alto, fuerte",
      "Más rápido, más alto, más fuerte",
-     "Lo más rápido posible",
      "Ciudad alta y fuerte",
-     "Rápido, alto, fuerte"
+     "Lo más rápido posible"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Son comparativos neutros (lema olímpico)."
    },
    {
     "pregunta": "Elige: «Leo fortior est ___ canis» (el león es más fuerte que el perro).",
     "opciones": [
-     "cum",
      "quam",
+     "ab",
      "et",
-     "ab"
+     "cum"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "quam = que (comparación)."
    },
    {
     "pregunta": "«Nihil est clarius luce» usa…",
     "opciones": [
-     "genitivo",
-     "quam",
+     "ablativo de comparación",
      "dativo",
-     "ablativo de comparación"
+     "genitivo",
+     "quam"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "luce = ablativo: «que la luz»."
    },
    {
     "pregunta": "Elige: «templum ___» (más alto, neutro).",
     "opciones": [
+     "altior",
      "altiorem",
      "altissimum",
-     "altior",
      "altius"
     ],
     "correcta": 3,
@@ -4354,56 +4492,56 @@
    {
     "pregunta": "¿Cuál es el superlativo de «pulcher»?",
     "opciones": [
-     "pulcherrimus",
-     "pulchrimus",
      "pulcherissimus",
-     "pulchrissimus"
+     "pulcherrimus",
+     "pulchrissimus",
+     "pulchrimus"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Adjetivos en -er: -errimus."
    },
    {
     "pregunta": "¿Cuál es el comparativo de «bonus»?",
     "opciones": [
      "bonissimus",
-     "melior",
+     "bonior",
      "optimus",
-     "bonior"
+     "melior"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "Irregular: bonus, melior, optimus."
    },
    {
     "pregunta": "¿Qué palabra española viene de «minimus»?",
     "opciones": [
+     "mínimo",
      "minuto",
      "mina",
-     "menudo",
-     "mínimo"
+     "menudo"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "parvus, minor, minimus."
    },
    {
     "pregunta": "¿Cómo se dice «la peor guerra»?",
     "opciones": [
-     "malissimum bellum",
-     "maximum bellum",
      "pessimum bellum",
-     "peius bellum"
+     "maximum bellum",
+     "peius bellum",
+     "malissimum bellum"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Superlativo de malus: pessimus (neutro: pessimum)."
    },
    {
     "pregunta": "¿Cuál es el superlativo de «facilis»?",
     "opciones": [
-     "facilior",
-     "facilerrimus",
      "facilissimus",
-     "facillimus"
+     "facillimus",
+     "facilerrimus",
+     "facilior"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "Algunos en -ilis: -illimus."
    }
   ],
@@ -4457,56 +4595,56 @@
    {
     "pregunta": "¿Cuál es el adverbio de «clarus»?",
     "opciones": [
-     "clare",
-     "clarissimus",
      "clariter",
-     "clarum"
+     "clarissimus",
+     "clarum",
+     "clare"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "1.ª/2.ª declinación: -e."
    },
    {
     "pregunta": "¿Cuál es el adverbio de «fortis»?",
     "opciones": [
-     "fortiter",
-     "forte",
+     "fortie",
      "fortius",
-     "fortie"
+     "fortiter",
+     "forte"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "3.ª declinación: -iter."
    },
    {
     "pregunta": "¿Cuál es el superlativo de «bene»?",
     "opciones": [
+     "melius",
      "optime",
-     "benissime",
      "optimus",
-     "melius"
+     "benissime"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "bene, melius, optime."
    },
    {
     "pregunta": "¿Qué significa «Festina lente»?",
     "opciones": [
-     "Fiesta lenta",
      "Apresúrate despacio",
-     "Lento pero seguro",
-     "Corre rápido"
+     "Corre rápido",
+     "Fiesta lenta",
+     "Lento pero seguro"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Era el lema de Augusto: actuar rápido, pero con cuidado."
    },
    {
     "pregunta": "Traduce: «Puer celerius currit quam frater».",
     "opciones": [
-     "El niño corre más rápido que su hermano",
      "El hermano corre más rápido que el niño",
      "El niño corre rápido con su hermano",
+     "El niño corre más rápido que su hermano",
      "El niño corre rapidísimo"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "celerius = comparativo del adverbio."
    }
   ],
@@ -4560,20 +4698,20 @@
    {
     "pregunta": "¿Cómo se dice «podemos»?",
     "opciones": [
-     "possumus",
-     "potsumus",
+     "potemus",
      "possimus",
-     "potemus"
+     "potsumus",
+     "possumus"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "pot- + sumus → possumus."
    },
    {
     "pregunta": "¿Cómo se dice «puedes»?",
     "opciones": [
      "posses",
-     "possus",
      "pos es",
+     "possus",
      "potes"
     ],
     "correcta": 3,
@@ -4582,34 +4720,34 @@
    {
     "pregunta": "¿Cuál es el infinitivo de possum?",
     "opciones": [
-     "potere",
      "posse",
-     "possere",
-     "potesse"
+     "potere",
+     "potesse",
+     "possere"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "possum, posse, potui."
    },
    {
     "pregunta": "Traduce: «Latine scribere non possunt».",
     "opciones": [
      "Escriben en latín",
-     "No podemos escribir en latín",
      "No saben latín",
-     "No pueden escribir en latín"
+     "No pueden escribir en latín",
+     "No podemos escribir en latín"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "possunt = pueden; scribere = escribir."
    },
    {
     "pregunta": "¿Cómo se dice «podía» (imperfecto)?",
     "opciones": [
-     "poterat",
-     "potuit",
      "potest",
-     "poterit"
+     "poterat",
+     "poterit",
+     "potuit"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Como erat: pot- + erat."
    }
   ],
@@ -4663,56 +4801,56 @@
    {
     "pregunta": "¿Cómo se dice «quieres»?",
     "opciones": [
-     "vis",
-     "vult",
+     "volis",
      "voles",
-     "volis"
+     "vis",
+     "vult"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "volo, vis, vult… irregular."
    },
    {
     "pregunta": "¿Qué significa «Noli timere!»?",
     "opciones": [
      "¡Quiero temer!",
+     "¡Teme!",
      "¡No temas!",
-     "No quiere temer",
-     "¡Teme!"
+     "No quiere temer"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "noli + infinitivo = prohibición."
    },
    {
     "pregunta": "«Malo» significa…",
     "opciones": [
-     "malo (adjetivo)",
+     "prefiero",
      "quiero mucho",
-     "no quiero",
-     "prefiero"
+     "malo (adjetivo)",
+     "no quiero"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "malo = magis volo, prefiero (¡no confundir con malus!)."
    },
    {
     "pregunta": "¿Cómo se dice «¡No griten!» (a varios)?",
     "opciones": [
      "Non clamate!",
-     "Nolunt clamare!",
      "Nolite clamare!",
-     "Noli clamare!"
+     "Noli clamare!",
+     "Nolunt clamare!"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "Plural: nolite + infinitivo."
    },
    {
     "pregunta": "¿Cuál es el infinitivo de volo?",
     "opciones": [
-     "volle",
      "velle",
-     "vellere",
-     "volere"
+     "volere",
+     "volle",
+     "vellere"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "volo, velle, volui."
    }
   ],
@@ -4736,17 +4874,40 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 49 · Repaso</b>\n\n📈 <b>Comparación</b>\n<pre>altus     altior      altissimus\npulcher   pulchrior   pulcherrimus\nbonus     melior      optimus\nmalus     peior       pessimus\nmagnus    maior       maximus\nparvus    minor       minimus</pre>\n«que» = <i>quam</i> o ablativo.\n\n🏃 <b>Adverbios:</b> <i>clare, fortiter, bene, male, facile</i>",
-   "🔢 <b>Números:</b> <i>primus, secundus, tertius…</i> · <i>Kalendae</i>, <i>Nonae</i>, <i>Idus</i>\n\n💪 <b>Verbos irregulares</b>\n• <i>possum, potes, potest…</i> + infinitivo\n• <i>volo, vis, vult · nolo · malo</i>\n• <i>Noli / nolite</i> + infinitivo = ¡no hagas!\n\n¡Solo quedan 11 días del bloque! 🎯"
+   "🔢 <b>Números:</b> <i>primus, secundus, tertius…</i> · <i>Kalendae</i>, <i>Nonae</i>, <i>Idus</i>\n\n💪 <b>Verbos irregulares</b>\n• <i>possum, potes, potest…</i> + infinitivo\n• <i>volo, vis, vult · nolo · malo</i>\n• <i>Noli / nolite</i> + infinitivo = ¡no hagas!\n\n¡Solo quedan 11 días del bloque! 🎯",
+   "📖 <b>Lectura de la semana 7: Los dos hermanos</b>\n\n<i>Marcus et Quintus fratres erant. Marcus maior erat, Quintus minor, sed Quintus celerior erat quam Marcus. Primā horā fratres ad flumen currere volebant. Quintus celerrime cucurrit et primus ad flumen venit; Marcus vix currere poterat. «Exspecta me, frater!» clamavit Marcus. Quintus dixit: «Tu non celer es, sed plus scis quam ego, nam multos libros legisti.»</i>\n\n📝 <b>Ayudas:</b> <i>celerrime</i> = rapidísimo (superlativo del adverbio) · <i>cucurrit</i> = corrió (perfecto de <i>curro</i>).\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>Marco y Quinto eran hermanos. Marco era el mayor; Quinto, el menor, pero Quinto era más rápido que Marco. A la primera hora, los hermanos querían correr hasta el río. Quinto corrió rapidísimo y llegó primero al río; Marco apenas podía correr. «¡Espérame, hermano!», gritó Marco. Quinto dijo: «Tú no eres rápido, pero sabes más que yo, pues has leído muchos libros».</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
+    "pregunta": "📖 ¿Quién era más rápido?",
+    "opciones": [
+     "Los dos igual",
+     "Quinto, el menor",
+     "Marco, el mayor",
+     "Ninguno"
+    ],
+    "correcta": 1,
+    "explicacion": "Quintus celerior erat quam Marcus."
+   },
+   {
+    "pregunta": "📖 Según Quinto, ¿por qué Marco sabe más?",
+    "opciones": [
+     "Porque ha leído muchos libros",
+     "Porque corre lento",
+     "Porque es mayor",
+     "Porque vive junto al río"
+    ],
+    "correcta": 0,
+    "explicacion": "nam multos libros legisti."
+   },
+   {
     "pregunta": "¿Cuál es el superlativo de «magnus»?",
     "opciones": [
      "maximus",
+     "magnerrimus",
      "maior",
-     "magnissimus",
-     "magnerrimus"
+     "magnissimus"
     ],
     "correcta": 0,
     "explicacion": "magnus, maior, maximus."
@@ -4754,45 +4915,45 @@
    {
     "pregunta": "¿Cuál es el adverbio de «celer»?",
     "opciones": [
-     "celeritas",
-     "celerius",
      "celeriter",
-     "celere"
+     "celere",
+     "celeritas",
+     "celerius"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "3.ª declinación: -iter."
    },
    {
     "pregunta": "¿Cómo se dice «pueden»?",
     "opciones": [
-     "potunt",
      "possint",
-     "posunt",
-     "possunt"
+     "potunt",
+     "possunt",
+     "posunt"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "pot- + sunt → possunt."
    },
    {
     "pregunta": "¿Cómo se dice «¡No temáis!»?",
     "opciones": [
-     "Noli timere!",
-     "Nolumus timere!",
+     "Nolite timere!",
      "Non timete!",
-     "Nolite timere!"
+     "Noli timere!",
+     "Nolumus timere!"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "Plural: nolite + infinitivo."
    },
    {
     "pregunta": "Traduce: «Marcus maior est quam frater».",
     "opciones": [
-     "Marco es mayor que su hermano",
      "El hermano es mayor que Marco",
+     "Marco es el mayor de los hermanos",
      "Marco es muy grande",
-     "Marco es el mayor de los hermanos"
+     "Marco es mayor que su hermano"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "maior = comparativo de magnus."
    }
   ],
@@ -4850,23 +5011,23 @@
    {
     "pregunta": "¿Cómo se dice «van»?",
     "opciones": [
-     "eant",
-     "ent",
      "eunt",
-     "iunt"
+     "eant",
+     "iunt",
+     "ent"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "eo, is, it, imus, itis, eunt."
    },
    {
     "pregunta": "¿Cómo se dice «iremos»?",
     "opciones": [
      "iemus",
+     "eamus",
      "ibimus",
-     "imus",
-     "eamus"
+     "imus"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "Futuro: ibo, ibis, ibit, ibimus…"
    },
    {
@@ -4874,32 +5035,32 @@
     "opciones": [
      "excito",
      "exercitus",
-     "exitus (salida, resultado)",
-     "exemplum"
+     "exemplum",
+     "exitus (salida, resultado)"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "exeo → exitus."
    },
    {
     "pregunta": "¿Cuál es el imperativo plural de «ire»?",
     "opciones": [
      "i!",
+     "itis!",
      "eunte!",
-     "ite!",
-     "itis!"
+     "ite!"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "i! (tú), ite! (vosotros)."
    },
    {
     "pregunta": "Traduce: «Milites flumen transeunt».",
     "opciones": [
-     "Los soldados cruzan el río",
-     "El río cruza a los soldados",
      "Los soldados vuelven del río",
-     "Los soldados salen del río"
+     "Los soldados salen del río",
+     "Los soldados cruzan el río",
+     "El río cruza a los soldados"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "transeunt = cruzan."
    }
   ],
@@ -4953,54 +5114,54 @@
    {
     "pregunta": "¿Cómo se dice «llevan»?",
     "opciones": [
+     "ferent",
      "fernt",
      "ferunt",
-     "ferent",
      "feriunt"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "fero, fers, fert, ferimus, fertis, ferunt."
    },
    {
     "pregunta": "¿Qué significa «Mihi nomen est Iulia»?",
     "opciones": [
-     "Me llamo Julia",
-     "Le di un nombre a Julia",
      "Julia es mi amiga",
-     "Tengo el nombre de Julia escrito"
+     "Tengo el nombre de Julia escrito",
+     "Me llamo Julia",
+     "Le di un nombre a Julia"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "Dativo de posesión: «para mí el nombre es Julia»."
    },
    {
     "pregunta": "¿Cuál es el perfecto de «fero»?",
     "opciones": [
-     "fervi",
-     "tuli",
+     "latum",
      "feri",
-     "latum"
+     "tuli",
+     "fervi"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "fero, ferre, tuli, latum: muy irregular."
    },
    {
     "pregunta": "Traduce: «Sunt nobis duo equi».",
     "opciones": [
-     "Tenemos dos caballos",
      "Hay dos caballos para ellos",
+     "Tenemos dos caballos",
      "Somos dos caballos",
      "Los caballos son nuestros amigos"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "nobis (dativo) + sunt = tenemos."
    },
    {
     "pregunta": "¿Cómo se dice «Te doy las gracias»?",
     "opciones": [
      "Gratias tibi ago",
-     "Tibi gratia est",
      "Gratias te habeo",
-     "Gratia te do"
+     "Gratia te do",
+     "Tibi gratia est"
     ],
     "correcta": 0,
     "explicacion": "Expresión fija: gratias agere = dar las gracias."
@@ -5056,12 +5217,12 @@
    {
     "pregunta": "¿Qué significa «aut… aut»?",
     "opciones": [
+     "pero… sino",
      "o… o",
      "ni… ni",
-     "tanto… como",
-     "pero… sino"
+     "tanto… como"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Aut Caesar aut nihil: o César o nada."
    },
    {
@@ -5078,12 +5239,12 @@
    {
     "pregunta": "¿Qué significa «Cogito, ergo sum»?",
     "opciones": [
+     "Pienso que soy",
      "Pienso, luego existo",
      "Si pienso, soy",
-     "Pienso que soy",
      "Pienso, pero existo"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "ergo = por lo tanto."
    },
    {
@@ -5101,9 +5262,9 @@
     "pregunta": "Traduce: «Neque legit neque scribit».",
     "opciones": [
      "Ni lee ni escribe",
+     "O lee o escribe",
      "Lee pero no escribe",
-     "Lee y escribe",
-     "O lee o escribe"
+     "Lee y escribe"
     ],
     "correcta": 0,
     "explicacion": "neque… neque = ni… ni."
@@ -5129,7 +5290,7 @@
   "tipo": "leccion",
   "mensajes": [
    "🌅 <b>Día 53 · Porque, mientras, si, aunque…</b>\n\nEstas conjunciones introducen una oración secundaria con el verbo en <b>indicativo</b> (los modos que ya sabes):\n\n• <i>quod, quia</i> → porque\n• <i>ubi, cum</i> → cuando\n• <i>dum</i> → mientras\n• <i>postquam</i> → después de que · <i>antequam</i> → antes de que\n• <i>si</i> → si · <i>nisi</i> → si no\n• <i>quamquam</i> → aunque",
-   "🔎 <b>Ejemplos</b>\n\n• <i>Gaudeo quia venisti.</i> → Me alegro porque viniste.\n• <i>Dum Romani consulunt, Saguntum capitur.</i> → Mientras los romanos deliberan, Sagunto es tomada. (Tito Livio)\n• <i>Si vis pacem, para bellum.</i> → Si quieres la paz, prepara la guerra.\n• <i>Quamquam fessi erant, milites pugnabant.</i> → Aunque estaban cansados, los soldados luchaban.\n\n🧠 <b>Para traducir</b>: identifica primero la oración principal y después la subordinada. Separa con comas mentalmente: [<i>Quamquam fessi erant</i>], [<i>milites pugnabant</i>]."
+   "🔎 <b>Ejemplos</b>\n\n• <i>Gaudeo quia venisti.</i> → Me alegro porque viniste.\n• <i>Dum magister docet, pueri audiunt.</i> → Mientras el maestro enseña, los niños escuchan.\n• <i>Si vis pacem, para bellum.</i> → Si quieres la paz, prepara la guerra.\n• <i>Quamquam fessi erant, milites pugnabant.</i> → Aunque estaban cansados, los soldados luchaban.\n\n🧠 <b>Para traducir</b>: identifica primero la oración principal y después la subordinada. Separa con comas mentalmente: [<i>Quamquam fessi erant</i>], [<i>milites pugnabant</i>]."
   ],
   "palabras": [
    {
@@ -5159,10 +5320,10 @@
    {
     "pregunta": "¿Qué significa «quamquam»?",
     "opciones": [
-     "cuando",
+     "mientras",
      "porque",
      "aunque",
-     "mientras"
+     "cuando"
     ],
     "correcta": 2,
     "explicacion": "quamquam = aunque (concesiva)."
@@ -5170,12 +5331,12 @@
    {
     "pregunta": "¿Qué significa «Dum spiro, spero»?",
     "opciones": [
-     "Respiro porque espero",
+     "Mientras respiro, tengo esperanza",
      "Si respiro, espero",
-     "Antes de respirar, espero",
-     "Mientras respiro, tengo esperanza"
+     "Respiro porque espero",
+     "Antes de respirar, espero"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "dum = mientras."
    },
    {
@@ -5192,23 +5353,23 @@
    {
     "pregunta": "¿Qué conjunción significa «si no»?",
     "opciones": [
-     "si",
      "num",
      "nisi",
-     "neque"
+     "neque",
+     "si"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "nisi = si no, a menos que."
    },
    {
     "pregunta": "En «Si venies, laeti erimus», ¿cuál es la oración principal?",
     "opciones": [
-     "Si venies",
-     "Las dos",
+     "Ninguna",
      "laeti erimus",
-     "Ninguna"
+     "Si venies",
+     "Las dos"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "La subordinada empieza con si; la principal es «estaremos contentos»."
    }
   ],
@@ -5262,56 +5423,56 @@
    {
     "pregunta": "¿Cómo se dice «Vivo en Roma»?",
     "opciones": [
+     "Romae habito",
      "Romam habito",
      "Romā habito",
-     "Romae habito",
      "In Romā habito"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Locativo de Roma: Romae."
    },
    {
     "pregunta": "¿Cómo se dice «Voy a Atenas»?",
     "opciones": [
      "In Athenae eo",
-     "Ad Athenis eo",
      "Athenas eo",
+     "Ad Athenis eo",
      "Athenis eo"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "Ciudades: acusativo sin preposición."
    },
    {
     "pregunta": "¿Qué significa «domum redeo»?",
     "opciones": [
      "Estoy en casa",
-     "Vuelvo a casa",
      "Vuelvo de casa",
+     "Vuelvo a casa",
      "La casa vuelve"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "domum = a casa (acusativo sin preposición)."
    },
    {
     "pregunta": "¿Qué significa «Carthagine»?",
     "opciones": [
-     "en Cartago (o desde Cartago)",
      "de los cartagineses",
-     "hacia Cartago",
-     "Cartago es"
+     "en Cartago (o desde Cartago)",
+     "Cartago es",
+     "hacia Cartago"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "Ablativo: locativo en la 3.ª, o «desde»."
    },
    {
     "pregunta": "¿Qué repetía Catón el Viejo al final de cada discurso?",
     "opciones": [
+     "Veni, vidi, vici",
      "Roma aeterna est",
      "Carthago delenda est",
-     "Alea iacta est",
-     "Veni, vidi, vici"
+     "Alea iacta est"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "«Cartago debe ser destruida»."
    }
   ],
@@ -5334,7 +5495,7 @@
   "titulo": "Complementos de tiempo",
   "tipo": "leccion",
   "mensajes": [
-   "🌅 <b>Día 55 · ¿Cuándo? ¿Cuánto tiempo?</b>\n\n⏰ <b>¿Cuándo?</b> → <b>ablativo</b> sin preposición:\n• <i>eo die</i> → ese día\n• <i>hieme</i> → en invierno\n• <i>prima luce</i> → al amanecer (con la primera luz)\n• <i>nocte</i> → de noche\n\n⏳ <b>¿Durante cuánto tiempo?</b> → <b>acusativo</b>:\n• <i>tres annos</i> → durante tres años\n• <i>multas horas</i> → durante muchas horas\n• <i>totam noctem</i> → toda la noche",
+   "🌅 <b>Día 55 · ¿Cuándo? ¿Cuánto tiempo?</b>\n\n⏰ <b>¿Cuándo?</b> → <b>ablativo</b> sin preposición:\n• <i>eo die</i> → ese día\n• <i>hieme</i> → en invierno\n• <i>primā luce</i> → al amanecer (con la primera luz)\n• <i>nocte</i> → de noche\n\n⏳ <b>¿Durante cuánto tiempo?</b> → <b>acusativo</b>:\n• <i>tres annos</i> → durante tres años\n• <i>multas horas</i> → durante muchas horas\n• <i>totam noctem</i> → toda la noche",
    "🔎 <b>Ejemplos</b>\n\n• <i>Aestate in agris laboramus.</i> → En verano trabajamos en los campos.\n• <i>Decem annos Troiam oppugnaverunt.</i> → Durante diez años atacaron Troya.\n• <i>Nocte stellas spectamus.</i> → De noche miramos las estrellas.\n• <i>Paucis diebus veniam.</i> → Vendré dentro de pocos días.\n\n🧠 <b>Resumen:</b> el ablativo responde a «cuándo» (un punto en el tiempo) y el acusativo a «cuánto tiempo» (una duración)."
   ],
   "palabras": [
@@ -5349,7 +5510,7 @@
    {
     "lat": "lux, lucis (f.)",
     "es": "luz",
-    "ejemplo": "Prima luce venit.",
+    "ejemplo": "Primā luce venit.",
     "traduccion": "Llegó al amanecer."
    },
    {
@@ -5365,45 +5526,45 @@
    {
     "pregunta": "¿Qué caso responde a «¿cuándo?»?",
     "opciones": [
-     "Dativo",
      "Acusativo",
-     "Ablativo",
-     "Genitivo"
+     "Genitivo",
+     "Dativo",
+     "Ablativo"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "Ablativo de tiempo: eo die, hieme."
    },
    {
     "pregunta": "¿Qué caso responde a «¿durante cuánto tiempo?»?",
     "opciones": [
-     "Ablativo",
      "Acusativo",
+     "Ablativo",
      "Nominativo",
      "Dativo"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Acusativo de extensión: tres annos."
    },
    {
     "pregunta": "Traduce: «Totam noctem laboravit».",
     "opciones": [
-     "Trabaja todas las noches",
      "Trabajó de noche",
-     "Trabajó una noche",
-     "Trabajó toda la noche"
+     "Trabaja todas las noches",
+     "Trabajó toda la noche",
+     "Trabajó una noche"
     ],
-    "correcta": 3,
+    "correcta": 2,
     "explicacion": "totam noctem = acusativo de duración."
    },
    {
-    "pregunta": "¿Qué significa «prima luce»?",
+    "pregunta": "¿Qué significa «primā luce»?",
     "opciones": [
-     "al amanecer",
+     "la primera luz eléctrica",
      "al mediodía",
-     "con la luna",
-     "la primera luz eléctrica"
+     "al amanecer",
+     "con la luna"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "Ablativo de tiempo: con la primera luz."
    },
    {
@@ -5411,10 +5572,10 @@
     "opciones": [
      "Hiemis",
      "Hiemem",
-     "Hieme",
-     "In hiemem"
+     "In hiemem",
+     "Hieme"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "¿Cuándo? → ablativo: hieme."
    }
   ],
@@ -5438,61 +5599,84 @@
   "tipo": "repaso",
   "mensajes": [
    "🔁 <b>Día 56 · Último repaso semanal</b>\n\n🦾 <b>Verbos irregulares</b>\n<pre>sum      es      est      (ser)\npossum   potes   potest   (poder)\nvolo     vis     vult     (querer)\neo       is      it       (ir)\nfero     fers    fert     (llevar)</pre>\n\n🎁 <b>Dativo de posesión:</b> <i>Est mihi liber</i> = tengo un libro · <i>Mihi nomen est…</i> = me llamo…",
-   "🧭 <b>Lugar</b>\n<i>Romam</i> (a Roma) · <i>Romā</i> (de Roma) · <i>Romae</i> (en Roma)\n<i>domum · domo · domi</i>\n\n⏰ <b>Tiempo</b>: ablativo = cuándo (<i>hieme</i>) · acusativo = cuánto tiempo (<i>tres annos</i>)\n\n🔗 <b>Conjunciones</b>: <i>sed, autem, nam, enim, igitur, itaque · quia, dum, si, quamquam</i>\n\n¡4 días más y terminas el primer bloque! 🏁"
+   "🧭 <b>Lugar</b>\n<i>Romam</i> (a Roma) · <i>Romā</i> (de Roma) · <i>Romae</i> (en Roma)\n<i>domum · domo · domi</i>\n\n⏰ <b>Tiempo</b>: ablativo = cuándo (<i>hieme</i>) · acusativo = cuánto tiempo (<i>tres annos</i>)\n\n🔗 <b>Conjunciones</b>: <i>sed, autem, nam, enim, igitur, itaque · quia, dum, si, quamquam</i>\n\n¡4 días más y terminas el primer bloque! 🏁",
+   "📖 <b>Lectura de la semana 8: Viaje a Atenas</b>\n\n<i>Aestate Marcus Romā Athenas iit. Tres menses iter faciebat; dum in nave erat, libros Graecos legebat. Athenis multos amicos habebat et multa didicit. Quamquam Athenas amabat, hieme Romam rediit, quia mater eum exspectabat. Domi matri dona attulit. Mater autem dixit: «Tu ipse, fili, praemium meum es!»</i>\n\n📝 <b>Ayudas:</b> <i>iit</i> = fue (perfecto de <i>eo</i>) · <i>Graecus</i> = griego · <i>multa</i> = muchas cosas.\n\n🇪🇸 <b>Traducción</b> (intenta primero tú, después tócala):\n<tg-spoiler>En verano Marco fue de Roma a Atenas. Durante tres meses estuvo de viaje; mientras estaba en la nave, leía libros griegos. En Atenas tenía muchos amigos y aprendió muchas cosas. Aunque amaba Atenas, en invierno volvió a Roma, porque su madre lo esperaba. En casa le trajo regalos a su madre. Pero la madre dijo: «¡Tú mismo, hijo, eres mi premio!».</tg-spoiler>\n\n🌙 En la noche hay preguntas sobre el texto 😉"
   ],
   "palabras": [],
   "quizzes": [
    {
+    "pregunta": "📖 ¿Cuánto tiempo duró el viaje?",
+    "opciones": [
+     "Todo el verano y el invierno",
+     "Un año",
+     "Tres días",
+     "Tres meses"
+    ],
+    "correcta": 3,
+    "explicacion": "Tres menses iter faciebat (acusativo de duración)."
+   },
+   {
+    "pregunta": "📖 ¿Por qué Marco volvió a Roma?",
+    "opciones": [
+     "Porque lo llamó el senado",
+     "Porque se acabó el dinero",
+     "Porque su madre lo esperaba",
+     "Porque odiaba Atenas"
+    ],
+    "correcta": 2,
+    "explicacion": "quia mater eum exspectabat."
+   },
+   {
     "pregunta": "¿Cómo se dice «va»?",
     "opciones": [
+     "vadit",
      "it",
      "eit",
-     "vadit",
      "is"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "eo, is, it."
    },
    {
     "pregunta": "¿Qué significa «Est nobis domus»?",
     "opciones": [
-     "Estamos en casa",
+     "Tenemos una casa",
      "La casa es nuestra amiga",
      "Vamos a casa",
-     "Tenemos una casa"
+     "Estamos en casa"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "Dativo de posesión."
    },
    {
     "pregunta": "¿Cómo se dice «en Roma»?",
     "opciones": [
-     "Romā",
      "Romae",
-     "Romam",
-     "in Romam"
+     "Romā",
+     "in Romam",
+     "Romam"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "Locativo: Romae."
    },
    {
     "pregunta": "Elige: «Multos ___ laboravit» (durante muchos años).",
     "opciones": [
      "anni",
-     "annos",
+     "annorum",
      "annis",
-     "annorum"
+     "annos"
     ],
-    "correcta": 1,
+    "correcta": 3,
     "explicacion": "Duración: acusativo."
    },
    {
     "pregunta": "¿Qué significa «quia»?",
     "opciones": [
      "porque",
-     "mientras",
+     "aunque",
      "si",
-     "aunque"
+     "mientras"
     ],
     "correcta": 0,
     "explicacion": "quia = porque."
@@ -5552,10 +5736,10 @@
    {
     "pregunta": "¿Qué significa «amatur»?",
     "opciones": [
-     "amaba",
+     "amará",
      "es amado",
      "ama",
-     "amará"
+     "amaba"
     ],
     "correcta": 1,
     "explicacion": "-tur = pasiva, 3.ª persona singular."
@@ -5565,30 +5749,30 @@
     "opciones": [
      "laudantur",
      "laudamus",
-     "laudamur",
-     "laudamini"
+     "laudamini",
+     "laudamur"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "-mur = pasiva, nosotros."
    },
    {
     "pregunta": "Traduce: «Puer a magistro laudatur».",
     "opciones": [
+     "El maestro alaba a los niños",
      "El maestro es alabado por el niño",
      "El niño es alabado por el maestro",
-     "El maestro alaba a los niños",
      "El niño alaba al maestro"
     ],
-    "correcta": 1,
+    "correcta": 2,
     "explicacion": "laudatur = es alabado; a magistro = por el maestro."
    },
    {
     "pregunta": "¿Cuál es la marca típica de la pasiva?",
     "opciones": [
+     "La terminación en -t",
      "El prefijo re-",
-     "La preposición cum",
      "La terminación en -r",
-     "La terminación en -t"
+     "La preposición cum"
     ],
     "correcta": 2,
     "explicacion": "amor, amatur, amantur…"
@@ -5596,12 +5780,12 @@
    {
     "pregunta": "«Urbs a militibus oppugnatur» significa…",
     "opciones": [
-     "La ciudad ataca a los soldados",
+     "La ciudad es atacada por los soldados",
      "Los soldados están en la ciudad",
-     "La ciudad será atacada",
-     "La ciudad es atacada por los soldados"
+     "La ciudad ataca a los soldados",
+     "La ciudad será atacada"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "a militibus = agente (persona)."
    }
   ],
@@ -5655,30 +5839,30 @@
    {
     "pregunta": "¿Dónde estaba el lobo?",
     "opciones": [
-     "En un lugar más alto que el cordero",
      "Más abajo que el cordero",
-     "Dentro del río",
-     "En el bosque, lejos"
+     "En el bosque, lejos",
+     "En un lugar más alto que el cordero",
+     "Dentro del río"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "Lupus in loco altiore stabat."
    },
    {
     "pregunta": "¿Por qué el cordero no podía enturbiar el agua del lobo?",
     "opciones": [
-     "Porque no tenía sed",
-     "Porque estaba dormido",
      "Porque el agua corría del lobo hacia él",
+     "Porque estaba dormido",
+     "Porque no tenía sed",
      "Porque era muy pequeño"
     ],
-    "correcta": 2,
+    "correcta": 0,
     "explicacion": "Aqua a te ad me fluit."
    },
    {
     "pregunta": "¿Qué responde el cordero a la acusación de hace seis meses?",
     "opciones": [
-     "Que fue su padre",
      "Que estaba enfermo",
+     "Que fue su padre",
      "Que entonces no había nacido",
      "Que no habla"
     ],
@@ -5689,19 +5873,19 @@
     "pregunta": "¿Qué tiempo verbal es «venerant»?",
     "opciones": [
      "Futuro: llegarán",
-     "Perfecto: llegaron",
+     "Pluscuamperfecto: habían llegado",
      "Imperfecto: llegaban",
-     "Pluscuamperfecto: habían llegado"
+     "Perfecto: llegaron"
     ],
-    "correcta": 3,
+    "correcta": 1,
     "explicacion": "ven- + -erant."
    },
    {
     "pregunta": "¿Cuál es la moraleja?",
     "opciones": [
-     "Los hijos pagan por los padres",
      "Los lobos son malos",
      "Hay que beber agua limpia",
+     "Los hijos pagan por los padres",
      "Los injustos inventan excusas para oprimir al inocente"
     ],
     "correcta": 3,
@@ -5758,23 +5942,23 @@
    {
     "pregunta": "¿Qué significa «Verba volant, scripta manent»?",
     "opciones": [
-     "Las promesas se cumplen",
      "Escribe lo que vuela",
-     "Las palabras vuelan, lo escrito permanece",
-     "Las palabras escritas vuelan"
+     "Las promesas se cumplen",
+     "Las palabras escritas vuelan",
+     "Las palabras vuelan, lo escrito permanece"
     ],
-    "correcta": 2,
+    "correcta": 3,
     "explicacion": "volant = vuelan; manent = permanecen."
    },
    {
     "pregunta": "En «Homo homini lupus», ¿qué caso es «homini»?",
     "opciones": [
-     "Nominativo plural",
      "Dativo: para el hombre",
+     "Nominativo plural",
      "Genitivo: del hombre",
      "Ablativo"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "homini = dativo singular de homo."
    },
    {
@@ -5793,8 +5977,8 @@
     "opciones": [
      "est",
      "et",
-     "sunt",
-     "non"
+     "non",
+     "sunt"
     ],
     "correcta": 0,
     "explicacion": "Ars longa [est], vita brevis [est]."
@@ -5802,12 +5986,12 @@
    {
     "pregunta": "«Discimus» significa…",
     "opciones": [
-     "discutimos",
+     "aprendemos",
      "enseñamos",
-     "decimos",
-     "aprendemos"
+     "discutimos",
+     "decimos"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "disco, discere = aprender."
    }
   ],
@@ -5838,43 +6022,43 @@
    {
     "pregunta": "¿Cuál es el genitivo singular de la 3.ª declinación?",
     "opciones": [
-     "-is",
      "-i",
-     "-ei",
-     "-ae"
+     "-is",
+     "-ae",
+     "-ei"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "rex, regis · corpus, corporis."
    },
    {
     "pregunta": "¿Qué tiempo es «audiveramus»?",
     "opciones": [
-     "Futuro perfecto",
      "Pluscuamperfecto: habíamos oído",
-     "Perfecto: oímos",
-     "Imperfecto: oíamos"
+     "Imperfecto: oíamos",
+     "Futuro perfecto",
+     "Perfecto: oímos"
     ],
-    "correcta": 1,
+    "correcta": 0,
     "explicacion": "audiv- + -eramus."
    },
    {
     "pregunta": "Elige: «Nauta ___ est» (valiente).",
     "opciones": [
-     "fortes",
-     "forte",
+     "fortis",
      "fortem",
-     "fortis"
+     "fortes",
+     "forte"
     ],
-    "correcta": 3,
+    "correcta": 0,
     "explicacion": "nauta es masculino singular: fortis."
    },
    {
     "pregunta": "¿Cómo se dice «No puedo ir»?",
     "opciones": [
      "Non eo posse",
-     "Ire non volo",
+     "Eo non possum",
      "Ire non possum",
-     "Eo non possum"
+     "Ire non volo"
     ],
     "correcta": 2,
     "explicacion": "possum + infinitivo (ire)."
@@ -5882,23 +6066,23 @@
    {
     "pregunta": "¿Qué significa «Carpe diem»?",
     "opciones": [
-     "El día es corto",
      "Cada día",
      "Aprovecha el día",
-     "Día de fiesta"
+     "Día de fiesta",
+     "El día es corto"
     ],
-    "correcta": 2,
+    "correcta": 1,
     "explicacion": "carpe = imperativo de carpo."
    },
    {
     "pregunta": "Traduce: «Urbs quam vidimus pulcherrima erat».",
     "opciones": [
+     "Veremos una ciudad hermosa",
      "La ciudad que vimos era hermosísima",
      "Vimos la ciudad más hermosa",
-     "La ciudad nos vio hermosa",
-     "Veremos una ciudad hermosa"
+     "La ciudad nos vio hermosa"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "quam = relativo (acusativo femenino); pulcherrima = superlativo."
    }
   ],
