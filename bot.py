@@ -43,6 +43,15 @@ ZONA = ZoneInfo(CONFIG.get("zona_horaria", "America/Santiago"))
 MODO = CONFIG.get("modo", "diferido")  # "diferido" (3 envíos) o "todo_junto" (1 envío)
 PREGUNTAS_PALABRAS = CONFIG.get("preguntas_palabras", 2)
 PREGUNTAS_REPASO = CONFIG.get("preguntas_repaso_vocabulario", 5)
+PREGUNTAS_ESPACIADAS = CONFIG.get("preguntas_repaso_espaciado", 2)
+DICCIONARIO_EN_REPASOS = CONFIG.get("diccionario_en_repasos", True)
+INTERVALOS_REPASO = (2, 4, 7, 14, 30)  # días atrás de donde salen las palabras a repasar
+HORA_INICIO = {
+    "mañana": CONFIG.get("hora_mañana", 7),
+    "tarde": CONFIG.get("hora_tarde", 12),
+    "noche": CONFIG.get("hora_noche", 18),
+}
+REGISTRO = BASE / "estado" / "enviados.txt"
 PAUSA = 3  # segundos entre mensajes (Telegram limita ~20 mensajes/minuto por grupo)
 MOMENTOS = ("mañana", "tarde", "noche")
 
@@ -150,6 +159,50 @@ def quizzes_de_palabras(palabras, n, rng, pool=None):
             for i, p in enumerate(elegidas)]
 
 
+def repaso_espaciado(d, rng):
+    """Palabras de hace 2, 4, 7, 14 y 30 días: se repasan justo cuando empiezan a olvidarse."""
+    candidatas = []
+    for atras in INTERVALOS_REPASO:
+        if d - atras >= 1:
+            candidatas += LECCIONES[d - atras - 1].get("palabras", [])
+    candidatas = [p for p in candidatas if not es_obvia(p)]
+    if not candidatas:
+        return []
+    quizzes = quizzes_de_palabras(candidatas, PREGUNTAS_ESPACIADAS, rng, pool=palabras_hasta(d))
+    for q in quizzes:
+        q["pregunta"] = ("🔁 Repaso · " + q["pregunta"])[:300]
+    return quizzes
+
+
+def clave_orden(p):
+    import unicodedata
+    t = unicodedata.normalize("NFD", lema(p).lower().lstrip("-"))
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def mensajes_diccionario(d):
+    """Todas las palabras vistas hasta el día d, en orden alfabético, en mensajes de < 4000 caracteres."""
+    palabras = sorted(palabras_hasta(d + 1), key=clave_orden)
+    if not palabras:
+        return []
+    cabecera = (f"📖 <b>Diccionario del curso</b> (días 1–{d})\n"
+                f"{len(palabras)} palabras aprendidas. ¡Guárdalo o búscalo en los mensajes fijados!\n")
+    bloques, actual, letra = [], cabecera, None
+    for p in palabras:
+        inicial = clave_orden(p)[:1].upper()
+        linea = ""
+        if inicial != letra:
+            linea += f"\n<b>— {inicial} —</b>\n"
+            letra = inicial
+        linea += f"<b>{p['lat']}</b> — {p['es']}\n"
+        if len(actual) + len(linea) > 3900:
+            bloques.append(actual)
+            actual = f"📖 <b>Diccionario</b> (continuación)\n"
+        actual += linea
+    bloques.append(actual)
+    return bloques
+
+
 # ---------------------------------------------------------------- mensajes
 
 def mensaje_palabras(d, palabras):
@@ -198,11 +251,17 @@ def envio(d, momento):
             acciones.append(("mensaje", mensaje_palabras(d, palabras)))
             acciones += [("quiz", q) for q in quizzes_de_palabras(
                 palabras, PREGUNTAS_PALABRAS, rng, pool=palabras_hasta(d + 1))]
+            acciones += [("quiz", q) for q in repaso_espaciado(d, rng)]
         antiguas = palabras_hasta(d)
         if es_repaso and len(antiguas) >= 4:
             acciones.append(("mensaje", f"☀️ <b>Día {d} · Repaso de vocabulario</b>\n\n"
                                         "Hoy no hay palabras nuevas: veamos cuántas recuerdas 🧠"))
             acciones += [("quiz", q) for q in quizzes_de_palabras(antiguas, PREGUNTAS_REPASO, rng, pool=antiguas)]
+        if es_repaso and DICCIONARIO_EN_REPASOS:
+            bloques = mensajes_diccionario(d)
+            if bloques:
+                acciones.append(("fijar", bloques[0]))
+                acciones += [("mensaje", b) for b in bloques[1:]]
 
     elif momento == "noche":
         if lec.get("quizzes"):
@@ -219,6 +278,50 @@ def envio_completo(d):
     for m in MOMENTOS:
         acciones += envio(d, m)
     return acciones
+
+
+# ---------------------------------------------------------------- registro de envíos
+
+def hoy():
+    return datetime.now(ZONA).date().isoformat()
+
+
+def ya_enviados():
+    if not REGISTRO.exists():
+        return set()
+    return {l.strip() for l in REGISTRO.read_text(encoding="utf-8").splitlines() if l.strip()}
+
+
+def registrar(momento, fecha=None):
+    REGISTRO.parent.mkdir(exist_ok=True)
+    lineas = sorted(ya_enviados() | {f"{fecha or hoy()} {momento}"})[-300:]
+    REGISTRO.write_text("\n".join(lineas) + "\n", encoding="utf-8")
+
+
+def pendientes_de_hoy():
+    """Envíos de hoy cuya hora ya llegó y que todavía no se han hecho, en orden."""
+    hora = datetime.now(ZONA).hour
+    hechos = ya_enviados()
+    momentos = ["mañana"] if MODO == "todo_junto" else list(MOMENTOS)
+    return [m for m in momentos
+            if hora >= HORA_INICIO[m] and f"{hoy()} {m}" not in hechos]
+
+
+def automatico():
+    d = dia_de_hoy()
+    if d < 1:
+        print(f"El curso todavía no empieza (comienza el {CONFIG['fecha_inicio']}).")
+        return
+    pendientes = pendientes_de_hoy()
+    if not pendientes:
+        print(f"Día {d}: nada pendiente por ahora.")
+        return
+    for m in pendientes:
+        acciones = envio_completo(d) if MODO == "todo_junto" else envio(d, m)
+        if acciones:
+            enviar(acciones)
+        registrar(m)  # se anota apenas termina cada envío
+        print(f"✅ Día {d} ({m}) enviado: {len(acciones)} mensajes.")
 
 
 # ---------------------------------------------------------------- Telegram
@@ -242,11 +345,19 @@ def llamar_telegram(metodo, datos):
 def enviar(acciones):
     chat_id = os.environ["TELEGRAM_CHAT_ID"].strip()
     for tipo, x in acciones:
-        if tipo == "mensaje":
-            llamar_telegram("sendMessage", {
+        if tipo in ("mensaje", "fijar"):
+            enviado = llamar_telegram("sendMessage", {
                 "chat_id": chat_id, "text": x, "parse_mode": "HTML",
                 "disable_web_page_preview": True,
             })
+            if tipo == "fijar":
+                try:
+                    llamar_telegram("pinChatMessage", {
+                        "chat_id": chat_id, "message_id": enviado["message_id"],
+                        "disable_notification": True,
+                    })
+                except RuntimeError as e:
+                    print("⚠️  No se pudo fijar el mensaje (¿el bot es administrador?):", e)
         else:
             llamar_telegram("sendPoll", {
                 "chat_id": chat_id,
@@ -263,8 +374,8 @@ def enviar(acciones):
 def mostrar(acciones):
     for tipo, x in acciones:
         print("-" * 60)
-        if tipo == "mensaje":
-            print(x)
+        if tipo in ("mensaje", "fijar"):
+            print(("📌 [SE FIJA] " if tipo == "fijar" else "") + x)
         else:
             print("QUIZ:", x["pregunta"])
             for i, o in enumerate(x["opciones"]):
@@ -342,10 +453,10 @@ def validar():
                 errores.append(f"{donde}: cada práctica debe ser [frase, solución]")
         for m in MOMENTOS:
             acciones = envio(d, m)
-            if len(acciones) > 18:
+            if len(acciones) > 20:
                 errores.append(f"{donde}: demasiados mensajes en la {m} ({len(acciones)})")
             for tipo, x in acciones:
-                if tipo == "mensaje":
+                if tipo in ("mensaje", "fijar"):
                     revisar_html(x, f"{donde}, {m}")
                 else:
                     revisar_quiz(x, f"{donde}, {m}")
@@ -370,12 +481,17 @@ def main():
     ap.add_argument("--prueba", action="store_true", help="mostrar sin enviar")
     ap.add_argument("--validar", action="store_true", help="revisar el contenido")
     ap.add_argument("--buscar-chat", action="store_true", help="mostrar chat_id de grupos")
+    ap.add_argument("--automatico", action="store_true",
+                    help="enviar lo pendiente de hoy según la hora, sin repetir (lo usa GitHub cada hora)")
     args = ap.parse_args()
 
     if args.validar:
         sys.exit(0 if validar() else 1)
     if args.buscar_chat:
         buscar_chat()
+        return
+    if args.automatico:
+        automatico()
         return
 
     d = args.dia or dia_de_hoy()
@@ -403,6 +519,9 @@ def main():
         mostrar(acciones)
     else:
         enviar(acciones)
+        if d == dia_de_hoy():  # para que el envío automático no lo repita
+            for m in (MOMENTOS if momento == "todo" else (momento,)):
+                registrar(m)
         print(f"✅ Día {d} ({momento}) enviado: {len(acciones)} mensajes.")
 
 
